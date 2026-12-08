@@ -1,0 +1,45 @@
+{
+  "name": "n8n-nodes-oxaide",
+  "version": "1.0.0",
+  "description": "n8n community node for Singapore ACRA UEN verification, company search, and IRAS GST status via the Oxaide REST API",
+  "keywords": [
+    "n8n-community-node-package",
+    "singapore",
+    "acra",
+    "uen",
+    "kyb",
+    "iras",
+    "gst",
+    "oxaide"
+  ],
+  "license": "MIT",
+  "homepage": "https://oxaide.com/developers",
+  "author": {
+    "name": "Hillmere Private Limited",
+    "email": "enquiries@hillmerehouse.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leewenjie/oxaide-mcp.git",
+    "directory": "n8n-nodes-oxaide"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/OxaideApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Oxaide/Oxaide.node.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
