@@ -1,6 +1,6 @@
 {
   "name": "@leewenjie/oxaide-mcp",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "MCP server for Singapore ACRA UEN lookups, company search, batch KYB verification, and cached IRAS GST status via the Oxaide REST API (2.13M entities; free 50-call/mo sandbox).",
   "mcpName": "io.github.leewenjie/oxaide",
   "homepage": "https://oxaide.com/developers",

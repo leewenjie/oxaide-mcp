@@ -3,7 +3,7 @@
   "name": "io.github.leewenjie/oxaide",
   "title": "Oxaide | Singapore ACRA UEN & GST KYB MCP Server",
   "description": "Query 2.13M Singapore ACRA entities, search by name, check IRAS GST verdicts via the Oxaide API.",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "websiteUrl": "https://oxaide.com/developers",
   "repository": {
     "source": "github",
@@ -14,7 +14,7 @@
     {
       "registryType": "npm",
       "identifier": "@leewenjie/oxaide-mcp",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "transport": {
         "type": "stdio"
       },
