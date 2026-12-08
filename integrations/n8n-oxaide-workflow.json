@@ -1,0 +1,50 @@
+{
+  "name": "Oxaide Singapore UEN & IRAS GST KYB Verification",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-manual",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "url": "=https://oxaide.com/api/v1/sg/entity/{{ $json.uen }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.OXAIDE_API_KEY }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "oxaide-lookup",
+      "name": "Oxaide SG Entity & GST Lookup",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 300]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Oxaide SG Entity & GST Lookup",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false,
+    "notes": "Set OXAIDE_API_KEY env var (free 50 calls/mo sandbox at https://oxaide.com/developers). Pass { \"uen\": \"201806463W\" } into the trigger."
+  }
+}

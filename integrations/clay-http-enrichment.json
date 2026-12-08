@@ -1,0 +1,21 @@
+{
+  "provider": "Oxaide Singapore Entity & GST API",
+  "docs_url": "https://oxaide.com/developers",
+  "clay_http_enrichment": {
+    "method": "GET",
+    "endpoint": "https://oxaide.com/api/v1/sg/entity/{{uen}}",
+    "headers": {
+      "Authorization": "Bearer {{OXAIDE_API_KEY}}",
+      "Accept": "application/json"
+    },
+    "output_fields": [
+      "data.uen",
+      "data.name",
+      "data.status",
+      "data.entity_type",
+      "data.registration_date",
+      "data.gst_registered"
+    ],
+    "notes": "A null gst_registered value means unknown (not yet cached), never unregistered. Batch endpoint POST /api/v1/sg/batch accepts up to 50 UENs per call on Starter ($49/mo) and above."
+  }
+}
