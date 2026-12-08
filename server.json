@@ -1,19 +1,31 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.leewenjie/oxaide",
-  "title": "Oxaide \u2014 Singapore company research for AI agents",
-  "description": "Agent-buys cited Singapore company research: ACRA/URA/GeBIZ packs, S$49/390/1500 per job.",
-  "version": "2.0.1",
-  "websiteUrl": "https://oxaide.com/agents",
+  "title": "Oxaide | Singapore ACRA UEN & GST KYB MCP Server",
+  "description": "Query 2.13M Singapore ACRA corporate entities, search companies by name, and check cached IRAS GST registration verdicts via the Oxaide REST API (free 50-call/month sandbox).",
+  "version": "2.0.2",
+  "websiteUrl": "https://oxaide.com/developers",
   "repository": {
     "source": "github",
     "url": "https://github.com/leewenjie/oxaide-mcp",
     "id": "leewenjie/oxaide-mcp"
   },
-  "remotes": [
+  "packages": [
     {
-      "type": "streamable-http",
-      "url": "https://oxaide.com/mcp"
+      "registryType": "npm",
+      "identifier": "@leewenjie/oxaide-mcp",
+      "version": "2.0.2",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "OXAIDE_API_KEY",
+          "description": "Oxaide API key (free 50-call/month sandbox key available at https://oxaide.com/developers)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
     }
   ]
 }
