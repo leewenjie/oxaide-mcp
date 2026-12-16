@@ -1,7 +1,7 @@
 {
   "name": "@leewenjie/oxaide-mcp",
-  "version": "2.0.3",
-  "description": "MCP server for Singapore ACRA UEN lookups, company search, batch KYB verification, and cached IRAS GST status via the Oxaide REST API (2.13M entities; free 50-call/mo sandbox).",
+  "version": "2.2.0",
+  "description": "MCP server for Singapore's 2.14M ACRA registry, 9-source KYB (MAS, BCA, GLEIF, GeBIZ, IRAS GST), and zero-auth live eGazette High Court insolvency alerts.",
   "mcpName": "io.github.leewenjie/oxaide",
   "homepage": "https://oxaide.com/developers",
   "type": "module",
@@ -31,7 +31,10 @@
     "gst",
     "iras",
     "kyb",
-    "due-diligence",
+    "egazette",
+    "insolvency",
+    "gebiz",
+    "mas",
     "corporate-registry"
   ]
 }

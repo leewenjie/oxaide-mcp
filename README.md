@@ -1,17 +1,38 @@
-# Oxaide MCP Server (`@leewenjie/oxaide-mcp`)
+# Oxaide Singapore Registry & Insolvency MCP (`@leewenjie/oxaide-mcp`)
 
-Zero-dependency stdio Model Context Protocol (MCP) server for **Singapore ACRA corporate entity lookups, name search, batch KYB verification, and cached IRAS GST registration verdicts** across **2,131,548 Singapore entities**.
+9-source Singapore corporate registry MCP server covering **2,138,423 ACRA entities** (15 Dec 2026 snapshot), cached IRAS GST verdicts, MAS Financial Institutions Directory licences, GLEIF LEI/BIC crosswalks, BCA contractor grades, GeBIZ government tender awards (FY21-FY26 archive S$118B+ and daily 24-category RSS), corporate OFAC/UN/UK watchlist hits, 6-digit postal cluster density, and daily **Singapore Government Gazette (eGazette) High Court insolvency alerts**.
 
 Maintained by **Hillmere Private Limited** (Singapore, UEN `201806463W`, est. 2018).
 
-- **API Docs & Instant Free Sandbox Key (50 calls/mo, no card):** https://oxaide.com/developers
-- **Free Web Checkers:** https://oxaide.com/tools/uen-check | https://oxaide.com/tools/gst-check | https://oxaide.com/tools/batch-check
-- **Institutional 5-Source Dataset (`OXAIDE_DATA` v2, Parquet / Snowflake):** https://hillmerehouse.com/data/oxaide-sg-kyb/
+- **Remote Hosted MCP (Zero-Auth Public Tools + OAuth 2.1):** `https://oxaide.com/mcp`
+- **MCP Server Card:** https://oxaide.com/mcp/server-card
+- **OpenAPI 3.1 & Free Sandbox Key (50 calls/mo, no card):** https://oxaide.com/developers
+- **Live Credit Risk & Insolvency Desk:** https://oxaide.com/for/credit-risk
 
-## Quick Start (Claude Desktop / Cursor / Windsurf)
+## Option 1: Remote Streamable HTTP (Recommended, Zero Install)
 
-1. Get a free sandbox key (`50 calls/month`, no credit card) at https://oxaide.com/developers.
-2. Add the MCP server to your client config:
+Connect directly to `https://oxaide.com/mcp` in Claude Desktop, Cursor, Windsurf, or Claude Code:
+
+```json
+{
+  "mcpServers": {
+    "oxaide-sg-registry": {
+      "type": "http",
+      "url": "https://oxaide.com/mcp"
+    }
+  }
+}
+```
+
+Test the live zero-auth eGazette early-warning feed immediately with `curl` (no API key required):
+
+```bash
+curl -sS https://oxaide.com/mcp \
+  -H 'Content-Type: application/json' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"sg_live_insolvency_alerts","arguments":{"limit":5}}}'
+```
+
+## Option 2: Local `stdio` Bridge (`npx @leewenjie/oxaide-mcp`)
 
 ```json
 {
@@ -27,29 +48,29 @@ Maintained by **Hillmere Private Limited** (Singapore, UEN `201806463W`, est. 20
 }
 ```
 
+`OXAIDE_API_KEY` is optional for the 3 public zero-auth tools (`sg_live_insolvency_alerts`, `sg_live_gebiz_awards`, `sg_business_pulse`). Issue a free 50-call/month sandbox key (no card) at https://oxaide.com/developers for single-entity and batch lookups.
+
 ## Available MCP Tools
 
-| Tool | Underlying Endpoint | Description |
+| Tool | Auth | Description |
 |---|---|---|
-| `sg_entity_lookup` | `GET /api/v1/sg/entity/:uen` | Normalized ACRA entity record (name, UEN, status, entity type, incorporation date, SSIC) plus cached IRAS GST verdict (`true` / `false` / `null`). |
-| `sg_company_search` | `GET /api/v1/sg/search?q=&limit=` | Search 2.13M Singapore entities by registered name (live entities ranked first, up to 25 results). |
-| `sg_batch_lookup` | `POST /api/v1/sg/batch` | Verify up to 50 Singapore UENs in one request (Starter, Growth, or Scale plans). |
+| `sg_live_insolvency_alerts` | **None (public)** | Daily eGazette High Court winding-up orders, applications, and provisional liquidators where ACRA still shows "Live Company", with source PDF URLs and SHA-256 hashes. |
+| `sg_live_gebiz_awards` | **None (public)** | Daily 24-category Singapore government GeBIZ tender awards joined to ACRA UENs and BCA grades. |
+| `sg_business_pulse` | **None (public)** | Macro Singapore corporate registry pulse across 2,138,423 ACRA entities. |
+| `sg_entity_lookup` | OAuth 2.1 / API Key | Full 9-source KYB payload for any Singapore UEN (ACRA, cached IRAS GST, MAS FID, GLEIF LEI/BIC, BCA grades, GeBIZ awards, corporate watchlist hits, postal cluster, eGazette alerts). |
+| `sg_company_search` | OAuth 2.1 / API Key | Ranked company name search across 2,138,423 ACRA entities (live entities ranked first). |
+| `sg_batch_lookup` | API Key (Paid) | Verify up to 50 Singapore UENs per request via `POST /api/v1/sg/batch`. |
 
-## API Plans vs Institutional Bulk Dataset
+## Pricing Overview (SGD)
 
-| Tier | Surface | Scope | Pricing |
-|---|---|---|---|
-| **Sandbox** | REST API / MCP | 50 calls/month, single lookup + search | Free (no card) |
-| **Starter / Growth / Scale** | REST API / MCP | 2,500 / 15,000 / 50,000 calls/month + batch (50/call) + Scale change webhooks | US$49 / US$149 / US$299 per month |
-| **Bulk CSV Tool** | Web (`oxaide.com/tools/batch-check`) | One-time supplier list verification (up to 500 or 2,500 UENs) | US$19 / US$49 one-time |
-| **OXAIDE_DATA v2** | Hillmere (`hillmerehouse.com/data/oxaide-sg-kyb/`) | Full 2.13M ACRA + 14,595 GLEIF LEIs + 24,014 BCA contractors + 18,464 GeBIZ awards + OFAC/UN/UK FCDO watchlist screening (monthly Apache Parquet & Snowflake delivery) | Enterprise license (US$1,499 to US$3,500/month) |
-
-## GST Semantics
-
-- `gst_registered: true` means the cached IRAS verdict confirms GST registration.
-- `gst_registered: false` means the cached IRAS verdict confirms the UEN is not on the GST register.
-- `gst_registered: null` means no verdict has been cached yet (unknown, never interpret as unregistered).
+| Surface | Scope | Pricing |
+|---|---|---|
+| **Public MCP & Web Checkers** | Live eGazette insolvency feed, daily GeBIZ awards, macro pulse, single web lookups | Free |
+| **9-Source KYB Dossier** | Instant PDF + SHA-256 JSON counterparty report (`oxaide.com/tools/dossier`) | S$39 one-time |
+| **Batch CSV Screening** | Upload supplier/borrower UEN CSV (`oxaide.com/tools/batch-check`) | S$25 / S$65 / S$650 one-time |
+| **Developer REST API** | 50 calls/mo Sandbox free; Starter / Growth / Scale (`oxaide.com/developers`) | Free / S$69 / S$199 / S$399 per month |
+| **Instant Monthly Desk CSV** | Full scored monthly Credit Risk (688 rows), CRE (464 rows), or Corporate Banking (622 rows) pack with instant post-checkout download | S$299 one-time or monthly seat |
 
 ## License & Provenance
 
-MIT License. Public register provenance: ACRA & GeBIZ via data.gov.sg (Singapore Open Data Licence v1.0) and IRAS GST Register. Research, not advice; confirm statutory filings directly on BizFile/IRAS.
+MIT License. Public register provenance: ACRA & GeBIZ via data.gov.sg (Singapore Open Data Licence v1.0), Singapore Government Gazette (`egazette.gov.sg`), BCA Contractors Registration System, MAS Financial Institutions Directory, GLEIF, and IRAS GST Register. Research, not legal or financial advice; confirm statutory filings directly on BizFile/IRAS.

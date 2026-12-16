@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "If you use or cite the Oxaide Singapore Entity & GST MCP server or dataset schema, please cite it as below."
+message: "If you use or cite the Oxaide Singapore 9-Source Corporate Registry & Insolvency MCP server, please cite it as below."
 type: software
-title: "Oxaide MCP Server: Singapore ACRA UEN & IRAS GST KYB Connector"
-version: 2.0.2
-date-released: 2026-12-08
+title: "Oxaide MCP Server: Singapore 9-Source Corporate Registry & eGazette Insolvency Connector"
+version: 2.2.0
+date-released: 2026-12-16
 url: "https://oxaide.com/developers"
 repository-code: "https://github.com/leewenjie/oxaide-mcp"
 license: MIT
@@ -16,6 +16,9 @@ keywords:
   - acra
   - uen
   - iras-gst
+  - egazette
+  - insolvency
+  - gebiz
   - kyb
   - model-context-protocol
   - corporate-registry

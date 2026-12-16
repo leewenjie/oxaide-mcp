@@ -1,28 +1,34 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.leewenjie/oxaide",
-  "title": "Oxaide | Singapore ACRA UEN & GST KYB MCP Server",
-  "description": "Query 2.13M Singapore ACRA entities, search by name, check IRAS GST verdicts via the Oxaide API.",
-  "version": "2.0.3",
+  "title": "Oxaide | Singapore 9-Source Registry & Insolvency MCP",
+  "description": "2.14M Singapore ACRA entities, 9-source KYB, live eGazette insolvency alerts & GeBIZ awards.",
+  "version": "2.2.0",
   "websiteUrl": "https://oxaide.com/developers",
   "repository": {
     "source": "github",
     "url": "https://github.com/leewenjie/oxaide-mcp",
     "id": "leewenjie/oxaide-mcp"
   },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://oxaide.com/mcp"
+    }
+  ],
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@leewenjie/oxaide-mcp",
-      "version": "2.0.3",
+      "version": "2.2.0",
       "transport": {
         "type": "stdio"
       },
       "environmentVariables": [
         {
           "name": "OXAIDE_API_KEY",
-          "description": "Oxaide API key (free 50-call/month sandbox key available at https://oxaide.com/developers)",
-          "isRequired": true,
+          "description": "Optional for zero-auth public feeds (eGazette insolvency, GeBIZ awards, pulse). Required for sg_entity_lookup / sg_company_search / sg_batch_lookup (free 50-call/mo sandbox at https://oxaide.com/developers).",
+          "isRequired": false,
           "isSecret": true
         }
       ]
