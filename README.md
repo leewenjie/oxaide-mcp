@@ -58,7 +58,7 @@ curl -sS https://oxaide.com/mcp \
 | `sg_live_gebiz_awards` | **None (public)** | Daily 24-category Singapore government GeBIZ tender awards joined to ACRA UENs and BCA grades. |
 | `sg_business_pulse` | **None (public)** | Macro Singapore corporate registry pulse across 2,138,423 ACRA entities. |
 | `sg_entity_lookup` | OAuth 2.1 / API Key | Full 9-source KYB payload for any Singapore UEN (ACRA, cached IRAS GST, MAS FID, GLEIF LEI/BIC, BCA grades, GeBIZ awards, corporate watchlist hits, postal cluster, eGazette alerts). |
-| `sg_company_search` | OAuth 2.1 / API Key | Ranked company name search across 2,138,423 ACRA entities (live entities ranked first). |
+| `sg_entity_search` | OAuth 2.1 / API Key | Ranked company name search across 2,138,423 ACRA entities (live entities ranked first). |
 | `sg_batch_lookup` | API Key (Paid) | Verify up to 50 Singapore UENs per request via `POST /api/v1/sg/batch`. |
 
 ## Pricing Overview (SGD)
@@ -70,6 +70,24 @@ curl -sS https://oxaide.com/mcp \
 | **Batch CSV Screening** | Upload supplier/borrower UEN CSV (`oxaide.com/tools/batch-check`) | S$25 / S$65 / S$650 one-time |
 | **Developer REST API** | 50 calls/mo Sandbox free; Starter / Growth / Scale (`oxaide.com/developers`) | Free / S$69 / S$199 / S$399 per month |
 | **Instant Monthly Desk CSV** | Full scored monthly Credit Risk (688 rows), CRE (464 rows), or Corporate Banking (622 rows) pack with instant post-checkout download | S$299 one-time or monthly seat |
+
+## Benchmarks and Open Sample Data
+
+This repository includes the `OXAIDE-SG-KYB-100` ground-truth benchmark (`benchmarks/oxaide-sg-kyb-100.json`) and SHA-256 verified December 2026 Singapore public-record anomaly samples (`samples/2026-12-17/`):
+
+- 74 of 100 benchmark questions depend on post-November 2026 live Gazette, ACRA, BCA, or auditor transitions (capping ungrounded static LLMs at 26.0% max accuracy without live tools).
+- Live Oxaide MCP verification achieved 377 ms median latency (`HTTP 200`) and 25/25 live UEN probe resolution. Full summary: https://hillmerehouse.com/data/oxaide-sg-kyb-benchmark/
+
+## Snowflake Marketplace (6 Live Zero-ETL Data Shares)
+
+All six shares include native Snowflake Semantic Views for Cortex Analyst and a 14-day free sample trial:
+
+- Free Singapore Business Pulse (`GZSWZ1NDJKK2F`): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKK2F
+- Singapore GeBIZ & BCA Procurement (`GZSWZ1NDJKK2N`, US$249/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKK2N
+- Core Singapore ACRA Register (`GZSWZ7YDQC0`, US$299/mo): https://app.snowflake.com/marketplace/listing/GZSWZ7YDQC0
+- Global LEI & Sanctions Graph, 3.39M LEIs (`GZSWZ1NDJKKIV`, US$299/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKKIV
+- APAC Corporate Register, 11.22M entities (`GZSWZ1NDJKKJ0`, US$599/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKKJ0
+- 10-View Institutional SG KYB Graph (`GZSWZ1NDJKK2J`, US$799/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKK2J
 
 ## License & Provenance
 

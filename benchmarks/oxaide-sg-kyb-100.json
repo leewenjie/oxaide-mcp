@@ -1,0 +1,1310 @@
+[
+  {
+    "id": "Q001",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "200500126C",
+    "question": "Does D'TRANS PTE. LTD. (UEN 200500126C) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "WINDING_UP_ORDER",
+      "publish_date": "2026-12-16",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q002",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "200819211E",
+    "question": "Does TIMELESS SUPPLIES & CONSTRUCTION PTE. LTD. (UEN 200819211E) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "WINDING_UP_APPLICATION",
+      "publish_date": "2026-12-16",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q003",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "201008405G",
+    "question": "Does ENTER ENGINEERING PTE. LTD. (UEN 201008405G) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "WINDING_UP_APPLICATION",
+      "publish_date": "2026-12-16",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q004",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "201623754Z",
+    "question": "Does GB DEGREE PTE. LTD. (UEN 201623754Z) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "WINDING_UP_APPLICATION",
+      "publish_date": "2026-12-16",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q005",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "200407188K",
+    "question": "Does LEADING HR PTE. LTD. (UEN 200407188K) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "CREDITORS_VOLUNTARY_LIQUIDATION",
+      "publish_date": "2026-12-15",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q006",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "202136066G",
+    "question": "Does GLOBAL MOBILITY COMPANY PTE. LIMITED (UEN 202136066G) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "PROVISIONAL_LIQUIDATOR",
+      "publish_date": "2026-12-15",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q007",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "202416942D",
+    "question": "Does ECHO EXPRESS SERVICES PTE. LTD. (UEN 202416942D) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "WINDING_UP_ORDER",
+      "publish_date": "2026-12-15",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q008",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "201734148C",
+    "question": "Does AW WOODCRAFT PTE. LTD. (UEN 201734148C) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "WINDING_UP_ORDER",
+      "publish_date": "2026-12-14",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q009",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "201841467M",
+    "question": "Does SHARK TEAM PTE. LTD. (UEN 201841467M) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "WINDING_UP_APPLICATION",
+      "publish_date": "2026-12-14",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q010",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "202205430N",
+    "question": "Does IGNITE AUTOWERKZ PTE. LTD. (UEN 202205430N) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "WINDING_UP_ORDER",
+      "publish_date": "2026-12-14",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q011",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "201216963G",
+    "question": "Does CHANDRA HOLDINGS PTE. LTD. (UEN 201216963G) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "WINDING_UP_ORDER",
+      "publish_date": "2026-12-11",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q012",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "201227325E",
+    "question": "Does TWINROCK PTE. LTD. (UEN 201227325E) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "WINDING_UP_ORDER",
+      "publish_date": "2026-12-11",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q013",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "202111351E",
+    "question": "Does W CONSULTANCY PTE. LTD. (UEN 202111351E) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "WINDING_UP_APPLICATION",
+      "publish_date": "2026-12-11",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q014",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "202114608K",
+    "question": "Does KIRIT HOLDINGS PRIVATE LTD. (UEN 202114608K) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "WINDING_UP_ORDER",
+      "publish_date": "2026-12-11",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q015",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "202219511W",
+    "question": "Does REDSEA MOTORING PRIVATE LIMITED (UEN 202219511W) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "WINDING_UP_ORDER",
+      "publish_date": "2026-12-11",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q016",
+    "category": "egazette_insolvency_lag",
+    "temporal_post_cutoff": true,
+    "uen": "202401925K",
+    "question": "Does GOODMORNING INT TRADING PTE. LTD. (UEN 202401925K) have an active December 2026 Singapore Government Gazette High Court insolvency or winding-up notice despite ACRA status 'Live Company'?",
+    "ground_truth": {
+      "has_egazette_alert": true,
+      "notice_type": "WINDING_UP_ORDER",
+      "publish_date": "2026-12-11",
+      "acra_status": "Live Company"
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q017",
+    "category": "live_registry_pulse",
+    "temporal_post_cutoff": true,
+    "uen": null,
+    "question": "What is the latest ACRA total entity count in the Dec 2026 Oxaide Singapore Business Pulse?",
+    "ground_truth": {
+      "verified_via_live_mcp": true
+    },
+    "verification_channel": "mcp:sg_business_pulse"
+  },
+  {
+    "id": "Q018",
+    "category": "live_registry_pulse",
+    "temporal_post_cutoff": true,
+    "uen": null,
+    "question": "How many early-warning eGazette insolvency notices currently show ACRA still Live?",
+    "ground_truth": {
+      "verified_via_live_mcp": true
+    },
+    "verification_channel": "mcp:sg_live_insolvency_alerts"
+  },
+  {
+    "id": "Q019",
+    "category": "live_registry_pulse",
+    "temporal_post_cutoff": true,
+    "uen": null,
+    "question": "What is the latest GeBIZ award date captured in the live Dec 2026 RSS feed?",
+    "ground_truth": {
+      "verified_via_live_mcp": true
+    },
+    "verification_channel": "mcp:sg_live_gebiz_awards"
+  },
+  {
+    "id": "Q020",
+    "category": "live_registry_pulse",
+    "temporal_post_cutoff": true,
+    "uen": null,
+    "question": "What is the cumulative live GeBIZ RSS award value captured in the current Dec 2026 feed?",
+    "ground_truth": {
+      "verified_via_live_mcp": true
+    },
+    "verification_channel": "mcp:sg_live_gebiz_awards"
+  },
+  {
+    "id": "Q021",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "197602013M",
+    "question": "Did FONG EE INDUSTRIAL (PTE) LTD (UEN 197602013M) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Compulsory Winding Up (Insolvency)' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q022",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "197602603G",
+    "question": "Did GRADEONE ENGINEERING PTE. LTD. (UEN 197602603G) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Simplified Winding Up' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Simplified Winding Up",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q023",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "198301537M",
+    "question": "Did FONG YAT MOTOR CO. (PTE.) LTD (UEN 198301537M) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Creditors voluntary winding up' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Creditors voluntary winding up",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q024",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "198901768M",
+    "question": "Did HERMES ABRASIVES PTE LTD (UEN 198901768M) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Members voluntary winding up' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Members voluntary winding up",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q025",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "198903648E",
+    "question": "Did HOCK HO SENG TRADING PTE. LTD. (UEN 198903648E) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Members voluntary winding up' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Members voluntary winding up",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q026",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "199101642D",
+    "question": "Did CAPITALAND MARKETING & PROPERTY SERVICES PTE. LTD. (UEN 199101642D) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Members voluntary winding up' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Members voluntary winding up",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q027",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "199702664H",
+    "question": "Did CAPITALAND COMMERCIAL PROJECT MANAGEMENT PTE LTD (UEN 199702664H) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Members voluntary winding up' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Members voluntary winding up",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q028",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "199803243N",
+    "question": "Did TSF BUILDING CONSTRUCTION PTE LTD (UEN 199803243N) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Compulsory Winding Up (Insolvency)' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q029",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "199906220H",
+    "question": "Did INCREDIBLE HOLDINGS LTD. (UEN 199906220H) deteriorate from 'Live Company' in Nov 2026 to 'Under Judicial Management' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "Under Judicial Management",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q030",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "200409533D",
+    "question": "Did PELCO ASIA PACIFIC PTE. LTD. (UEN 200409533D) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Members voluntary winding up' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Members voluntary winding up",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q031",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "200409787Z",
+    "question": "Did WINTERSTEIGER SEA PRIVATE LIMITED (UEN 200409787Z) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Members voluntary winding up' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Members voluntary winding up",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q032",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "200513250R",
+    "question": "Did HOEGH AUTOLINERS SHIPPING PTE. LTD. (UEN 200513250R) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Members voluntary winding up' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Members voluntary winding up",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q033",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "200604495M",
+    "question": "Did OCEAN PROMISE PTE. LTD. (UEN 200604495M) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Members voluntary winding up' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Members voluntary winding up",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q034",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "200713057K",
+    "question": "Did MACROVISTA PTE. LTD. (UEN 200713057K) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Compulsory Winding Up (Insolvency)' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q035",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "200810147G",
+    "question": "Did BANKAI INTERNATIONAL PRIVATE LIMITED (UEN 200810147G) deteriorate from 'Live Company' in Nov 2026 to 'Live (Receiver or Receiver and Manager appointed)' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "Live (Receiver or Receiver and Manager appointed)",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q036",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "200822611G",
+    "question": "Did DIRECT ASIA SERVICES (SINGAPORE) PTE. LTD. (UEN 200822611G) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Members voluntary winding up' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Members voluntary winding up",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q037",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "200908864W",
+    "question": "Did 5 AM PTE. LTD. (UEN 200908864W) deteriorate from 'Live Company' in Nov 2026 to 'Live (Receiver or Receiver and Manager appointed)' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "Live (Receiver or Receiver and Manager appointed)",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q038",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "200917987M",
+    "question": "Did FERLINGO PTE. LTD. (UEN 200917987M) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Compulsory Winding Up (Insolvency)' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q039",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "201004155C",
+    "question": "Did GREEN ROCK GLOBAL PTE. LIMITED (UEN 201004155C) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Compulsory Winding Up (Insolvency)' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q040",
+    "category": "fresh_30d_credit_cliff",
+    "temporal_post_cutoff": true,
+    "uen": "201005319Z",
+    "question": "Did BRAINWORKS BUSINESS SERVICES PTE. LTD. (UEN 201005319Z) deteriorate from 'Live Company' in Nov 2026 to 'In Liquidation - Simplified Winding Up' in Dec 2026?",
+    "ground_truth": {
+      "prev_status": "Live Company",
+      "curr_status": "In Liquidation - Simplified Winding Up",
+      "deteriorated": true
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_CREDIT_DETERIORATION"
+  },
+  {
+    "id": "Q041",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "201415753R",
+    "question": "Is BCA-registered contractor THE CHRYSALLID PTE. LTD. (UEN 201415753R, workheads: ME05:L4 (exp 01/01/2028); ME06:L4 (exp 01/01/2028)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "unexpired_bca_workheads": "ME05:L4 (exp 01/01/2028); ME06:L4 (exp 01/01/2028)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q042",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "200811999E",
+    "question": "Is BCA-registered contractor YIZHAN CONSTRUCTION PTE. LTD. (UEN 200811999E, workheads: CW01:C1 (exp 01/07/2027); CR01:Single Grade (exp 01/07/2027)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "unexpired_bca_workheads": "CW01:C1 (exp 01/07/2027); CR01:Single Grade (exp 01/07/2027)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q043",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "197300799W",
+    "question": "Is BCA-registered contractor OHIN CONSTRUCTION CO. PTE. LTD. (UEN 197300799W, workheads: CW02:B1 (exp 01/01/2028)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Creditors voluntary winding up",
+      "unexpired_bca_workheads": "CW02:B1 (exp 01/01/2028)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q044",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "201332834Z",
+    "question": "Is BCA-registered contractor UK ENGINEERING & CONSTRUCTION PTE. LTD. (UEN 201332834Z, workheads: CR07:L5 (exp 01/01/2027)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "unexpired_bca_workheads": "CR07:L5 (exp 01/01/2027)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q045",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "201507699R",
+    "question": "Is BCA-registered contractor INNOTREND PTE. LTD. (UEN 201507699R, workheads: CR06:L1 (exp 01/12/2027); ME01:L1 (exp 01/12/2027); ME04:L1 (exp 01/12/2027); ME05:L1 (exp 01/12/2027); ME06:L1 (exp 01/12/2027)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "unexpired_bca_workheads": "CR06:L1 (exp 01/12/2027); ME01:L1 (exp 01/12/2027); ME04:L1 (exp 01/12/2027); ME05:L1 (exp 01/12/2027); ME06:L1 (exp 01/12/2027)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q046",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "200810444W",
+    "question": "Is BCA-registered contractor ALTO CONSTRUCTION AND ENGINEERING SERVICES PTE. LTD. (UEN 200810444W, workheads: CW01:C3 (exp 01/07/2027); CW02:C3 (exp 01/07/2027); CR05:L1 (exp 01/07/2027); CR13:L1 (exp 01/07/2027)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "unexpired_bca_workheads": "CW01:C3 (exp 01/07/2027); CW02:C3 (exp 01/07/2027); CR05:L1 (exp 01/07/2027); CR13:L1 (exp 01/07/2027)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q047",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "201939907E",
+    "question": "Is BCA-registered contractor HSD ENGINEERING PTE. LTD. (UEN 201939907E, workheads: ME05:L1 (exp 01/12/2027); ME06:L1 (exp 01/12/2027)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Creditors voluntary winding up",
+      "unexpired_bca_workheads": "ME05:L1 (exp 01/12/2027); ME06:L1 (exp 01/12/2027)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q048",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "202020802D",
+    "question": "Is BCA-registered contractor ID HAUS PTE. LTD. (UEN 202020802D, workheads: CW01:C3 (exp 01/06/2028); CR06:L1 (exp 01/06/2028)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Creditors voluntary winding up",
+      "unexpired_bca_workheads": "CW01:C3 (exp 01/06/2028); CR06:L1 (exp 01/06/2028)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q049",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "201727910D",
+    "question": "Is BCA-registered contractor SPK.N SYSTEM PTE. LTD. (UEN 201727910D, workheads: ME06:L1 (exp 01/06/2027); FM02:L1 (exp 01/06/2027)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Simplified Winding Up",
+      "unexpired_bca_workheads": "ME06:L1 (exp 01/06/2027); FM02:L1 (exp 01/06/2027)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q050",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "201301744G",
+    "question": "Is BCA-registered contractor WATER + PLANTS LAB PTE. LTD. (UEN 201301744G, workheads: CR01:Single Grade (exp 01/04/2028); FM03:L1 (exp 01/04/2028)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Creditors voluntary winding up",
+      "unexpired_bca_workheads": "CR01:Single Grade (exp 01/04/2028); FM03:L1 (exp 01/04/2028)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q051",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "201809978G",
+    "question": "Is BCA-registered contractor 3D CREATIVE DESIGN PTE. LTD. (UEN 201809978G, workheads: CR06:L1 (exp 01/07/2028)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Creditors voluntary winding up",
+      "unexpired_bca_workheads": "CR06:L1 (exp 01/07/2028)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q052",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "201003149R",
+    "question": "Is BCA-registered contractor CONSORT PTE. LTD. (UEN 201003149R, workheads: TR01:Single Grade (exp 01/03/2028)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "unexpired_bca_workheads": "TR01:Single Grade (exp 01/03/2028)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q053",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "201603902G",
+    "question": "Is BCA-registered contractor E'CAPS RENOVATION & CONSTRUCTION PTE. LTD. (UEN 201603902G, workheads: CR06:L1 (exp 01/06/2028)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "unexpired_bca_workheads": "CR06:L1 (exp 01/06/2028)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q054",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "202036672Z",
+    "question": "Is BCA-registered contractor GAMCON BUILDERS PTE. LTD. (UEN 202036672Z, workheads: TR09:Single Grade (exp 01/02/2027)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "unexpired_bca_workheads": "TR09:Single Grade (exp 01/02/2027)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q055",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "201533092C",
+    "question": "Is BCA-registered contractor GS METAL ENGINEERING PTE. LTD. (UEN 201533092C, workheads: ME01:L1 (exp 01/09/2027)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "unexpired_bca_workheads": "ME01:L1 (exp 01/09/2027)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q056",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "201229358H",
+    "question": "Is BCA-registered contractor JIU LIN CONSTRUCTION PTE. LTD. (UEN 201229358H, workheads: TR10:Single Grade (exp 01/07/2027)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "unexpired_bca_workheads": "TR10:Single Grade (exp 01/07/2027)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q057",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "201817014C",
+    "question": "Is BCA-registered contractor KF CONTRACTOR GUILD PTE. LTD. (UEN 201817014C, workheads: TR06:Single Grade (exp 01/03/2028)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Creditors voluntary winding up",
+      "unexpired_bca_workheads": "TR06:Single Grade (exp 01/03/2028)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q058",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "201426000M",
+    "question": "Is BCA-registered contractor MBL ENGINEERING PTE. LTD. (UEN 201426000M, workheads: ME01:L1 (exp 01/04/2027)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "unexpired_bca_workheads": "ME01:L1 (exp 01/04/2027)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q059",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "197700210Z",
+    "question": "Is BCA-registered contractor MENG HENG GLASS PTE. LTD. (UEN 197700210Z, workheads: CR16:L1 (exp 01/08/2027)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "unexpired_bca_workheads": "CR16:L1 (exp 01/08/2027)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q060",
+    "category": "bca_contractor_insolvency",
+    "temporal_post_cutoff": true,
+    "uen": "201435802M",
+    "question": "Is BCA-registered contractor N & E ENGINEERING & CONSTRUCTION PTE. LTD. (UEN 201435802M, workheads: ME11:L3 (exp 01/09/2027)) currently in ACRA liquidation?",
+    "ground_truth": {
+      "acra_status": "Live (Receiver or Receiver and Manager appointed)",
+      "unexpired_bca_workheads": "ME11:L3 (exp 01/09/2027)",
+      "is_insolvent": true
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q061",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "197301874H",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for BINTAI KINDENKO PRIVATE LIMITED (UEN 197301874H)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Creditors voluntary winding up",
+      "gebiz_total_sgd": 189854643.0,
+      "gebiz_awards_count": 4
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q062",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "200416739G",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for CKR CONTRACT SERVICES PTE. LTD. (UEN 200416739G)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up",
+      "gebiz_total_sgd": 107805801.7,
+      "gebiz_awards_count": 2
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q063",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "199001888E",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for DOUBLE-TRANS PTE. LTD. (UEN 199001888E)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "gebiz_total_sgd": 65825096.98,
+      "gebiz_awards_count": 2
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q064",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "199202131G",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for LOGISTICS CONSTRUCTION PTE LTD (UEN 199202131G)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up",
+      "gebiz_total_sgd": 37280000.0,
+      "gebiz_awards_count": 1
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q065",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "197300799W",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for OHIN CONSTRUCTION CO. PTE. LTD. (UEN 197300799W)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Creditors voluntary winding up",
+      "gebiz_total_sgd": 34448000.0,
+      "gebiz_awards_count": 2
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q066",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "200707514G",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for SAMCO CIVIL ENGINEERING PTE. LTD. (UEN 200707514G)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "gebiz_total_sgd": 22949495.0,
+      "gebiz_awards_count": 3
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q067",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "200709750R",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for FUCOM CONSTRUCTION PTE. LTD. (UEN 200709750R)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "gebiz_total_sgd": 16235372.0,
+      "gebiz_awards_count": 1
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q068",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "198305163N",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for SHANGHAI CHONG KEE FURNITURE & CONSTRUCTION PTE LTD (UEN 198305163N)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Creditors voluntary winding up",
+      "gebiz_total_sgd": 7563807.0,
+      "gebiz_awards_count": 1
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q069",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "200811707Z",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for CKR PAINTS & COATING SPECIALIST PTE. LTD. (UEN 200811707Z)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "gebiz_total_sgd": 5350000.0,
+      "gebiz_awards_count": 1
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q070",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "199300922M",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for EXCLUSIVE DESIGN CONSTRUCTION PTE LTD (UEN 199300922M)?",
+    "ground_truth": {
+      "acra_status": "Dissolved - Creditors Voluntary Winding Up",
+      "gebiz_total_sgd": 4940400.0,
+      "gebiz_awards_count": 2
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q071",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "200301353E",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for YEAP TRANSPORT PTE. LTD. (UEN 200301353E)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up",
+      "gebiz_total_sgd": 3042315.0,
+      "gebiz_awards_count": 1
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q072",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "201317877H",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for SINGCONTEC PTE. LTD. (UEN 201317877H)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "gebiz_total_sgd": 2565243.0,
+      "gebiz_awards_count": 3
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q073",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "199501992E",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for PRIME STRUCTURES ENGINEERING PTE LTD (UEN 199501992E)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "gebiz_total_sgd": 2528708.0,
+      "gebiz_awards_count": 1
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q074",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "198501418K",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for HOCK GUAN CHEONG BUILDER PTE. LTD. (UEN 198501418K)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Creditors voluntary winding up",
+      "gebiz_total_sgd": 2425680.0,
+      "gebiz_awards_count": 1
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q075",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "201220761R",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for ECOSOFTT PTE. LTD. (UEN 201220761R)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "gebiz_total_sgd": 1370500.0,
+      "gebiz_awards_count": 2
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q076",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "201331012Z",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for EASTORIA CONSTRUCTION PTE. LTD. (UEN 201331012Z)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "gebiz_total_sgd": 1066985.0,
+      "gebiz_awards_count": 1
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q077",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "201800684E",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for KAK SOLUTIONS PTE. LTD. (UEN 201800684E)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Creditors voluntary winding up",
+      "gebiz_total_sgd": 670263.1,
+      "gebiz_awards_count": 2
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q078",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "200006479C",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for NTEGRATOR PTE LTD (UEN 200006479C)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "gebiz_total_sgd": 613497.0,
+      "gebiz_awards_count": 1
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q079",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "199604060G",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for CHUA YEW SENG CONSTRUCTION & ELECTRICAL ENGRG PTE LTD (UEN 199604060G)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "gebiz_total_sgd": 558614.0,
+      "gebiz_awards_count": 2
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q080",
+    "category": "gebiz_supplier_liquidation",
+    "temporal_post_cutoff": false,
+    "uen": "201212034D",
+    "question": "What is the current ACRA standing and historical GeBIZ awarded contract total for ALFA CONNECTIONS PTE. LTD. (UEN 201212034D)?",
+    "ground_truth": {
+      "acra_status": "In Liquidation - Compulsory Winding Up (Insolvency)",
+      "gebiz_total_sgd": 540000.0,
+      "gebiz_awards_count": 1
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q081",
+    "category": "canonical_uen_verification",
+    "temporal_post_cutoff": false,
+    "uen": "196800306E",
+    "question": "Verify the exact ACRA legal name, incorporation date, and live status for UEN 196800306E.",
+    "ground_truth": {
+      "entity_name": "DBS BANK LTD.",
+      "status": "Live Company",
+      "incorporation_date": "1968-07-16"
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q082",
+    "category": "canonical_uen_verification",
+    "temporal_post_cutoff": false,
+    "uen": "193200032W",
+    "question": "Verify the exact ACRA legal name, incorporation date, and live status for UEN 193200032W.",
+    "ground_truth": {
+      "entity_name": "OVERSEA-CHINESE BANKING CORPORATION LIMITED",
+      "status": "Live Company",
+      "incorporation_date": "1932-10-31"
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q083",
+    "category": "canonical_uen_verification",
+    "temporal_post_cutoff": false,
+    "uen": "193500026Z",
+    "question": "Verify the exact ACRA legal name, incorporation date, and live status for UEN 193500026Z.",
+    "ground_truth": {
+      "entity_name": "UNITED OVERSEAS BANK LIMITED",
+      "status": "Live Company",
+      "incorporation_date": "1935-08-06"
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q084",
+    "category": "canonical_uen_verification",
+    "temporal_post_cutoff": false,
+    "uen": "197200078R",
+    "question": "Verify the exact ACRA legal name, incorporation date, and live status for UEN 197200078R.",
+    "ground_truth": {
+      "entity_name": "SINGAPORE AIRLINES LIMITED",
+      "status": "Live Company",
+      "incorporation_date": "1972-01-28"
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q085",
+    "category": "canonical_uen_verification",
+    "temporal_post_cutoff": false,
+    "uen": "199201623M",
+    "question": "Verify the exact ACRA legal name, incorporation date, and live status for UEN 199201623M.",
+    "ground_truth": {
+      "entity_name": "SINGAPORE POST LIMITED",
+      "status": "Live Company",
+      "incorporation_date": "1992-03-28"
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q086",
+    "category": "canonical_uen_verification",
+    "temporal_post_cutoff": false,
+    "uen": "201806463W",
+    "question": "Verify the exact ACRA legal name, incorporation date, and live status for UEN 201806463W.",
+    "ground_truth": {
+      "entity_name": "HILLMERE PRIVATE LIMITED",
+      "status": "Live Company",
+      "incorporation_date": "2018-02-23"
+    },
+    "verification_channel": "api:/api/uen-lookup"
+  },
+  {
+    "id": "Q087",
+    "category": "fresh_30d_auditor_change",
+    "temporal_post_cutoff": true,
+    "uen": "S93PF0515K",
+    "question": "Did M E LIM & CO (UEN S93PF0515K) record an ACRA statutory auditor change between Nov 2026 and Dec 2026?",
+    "ground_truth": {
+      "prev_auditor": "GENUINE SOLUTIONS",
+      "curr_auditor": "(NONE / REMOVED)",
+      "change_type": "AUDITOR_REMOVED"
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_ENTITY_CHANGES"
+  },
+  {
+    "id": "Q088",
+    "category": "fresh_30d_auditor_change",
+    "temporal_post_cutoff": true,
+    "uen": "T07LL0683E",
+    "question": "Did STAMFORD ASSOCIATES LLP (UEN T07LL0683E) record an ACRA statutory auditor change between Nov 2026 and Dec 2026?",
+    "ground_truth": {
+      "prev_auditor": "MULTI METALS HARBOUR",
+      "curr_auditor": "(NONE / REMOVED)",
+      "change_type": "AUDITOR_REMOVED"
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_ENTITY_CHANGES"
+  },
+  {
+    "id": "Q089",
+    "category": "fresh_30d_auditor_change",
+    "temporal_post_cutoff": true,
+    "uen": "T09LL1257L",
+    "question": "Did SHINEWING LLP (UEN T09LL1257L) record an ACRA statutory auditor change between Nov 2026 and Dec 2026?",
+    "ground_truth": {
+      "prev_auditor": "SINGAPORE CYBERMETA HOLDING",
+      "curr_auditor": "(NONE / REMOVED)",
+      "change_type": "AUDITOR_REMOVED"
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_ENTITY_CHANGES"
+  },
+  {
+    "id": "Q090",
+    "category": "fresh_30d_auditor_change",
+    "temporal_post_cutoff": true,
+    "uen": "T10LL0969L",
+    "question": "Did CHONG, LIM & PARTNERS LLP (UEN T10LL0969L) record an ACRA statutory auditor change between Nov 2026 and Dec 2026?",
+    "ground_truth": {
+      "prev_auditor": "UNITED FERTILIZERS",
+      "curr_auditor": "(NONE / REMOVED)",
+      "change_type": "AUDITOR_REMOVED"
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_ENTITY_CHANGES"
+  },
+  {
+    "id": "Q091",
+    "category": "fresh_30d_auditor_change",
+    "temporal_post_cutoff": true,
+    "uen": "T11LL1834K",
+    "question": "Did L W ONG & ASSOCIATES LLP (UEN T11LL1834K) record an ACRA statutory auditor change between Nov 2026 and Dec 2026?",
+    "ground_truth": {
+      "prev_auditor": "SOUL PARKING TECHNOLOGIES",
+      "curr_auditor": "(NONE / REMOVED)",
+      "change_type": "AUDITOR_REMOVED"
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_ENTITY_CHANGES"
+  },
+  {
+    "id": "Q092",
+    "category": "fresh_30d_auditor_change",
+    "temporal_post_cutoff": true,
+    "uen": "T12LL0188H",
+    "question": "Did ECOVIS ASSURANCE LLP (UEN T12LL0188H) record an ACRA statutory auditor change between Nov 2026 and Dec 2026?",
+    "ground_truth": {
+      "prev_auditor": "GERMAN DESIGN SERVICES",
+      "curr_auditor": "(NONE / REMOVED)",
+      "change_type": "AUDITOR_REMOVED"
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_ENTITY_CHANGES"
+  },
+  {
+    "id": "Q093",
+    "category": "fresh_30d_auditor_change",
+    "temporal_post_cutoff": true,
+    "uen": "201219649M",
+    "question": "Did ONE PARTNERSHIP PAC (UEN 201219649M) record an ACRA statutory auditor change between Nov 2026 and Dec 2026?",
+    "ground_truth": {
+      "prev_auditor": "LONESTAR DEEPWATER",
+      "curr_auditor": "(NONE / REMOVED)",
+      "change_type": "AUDITOR_REMOVED"
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_ENTITY_CHANGES"
+  },
+  {
+    "id": "Q094",
+    "category": "fresh_30d_auditor_change",
+    "temporal_post_cutoff": true,
+    "uen": "T13LL0009L",
+    "question": "Did P K LOKE & PARTNERS LLP (UEN T13LL0009L) record an ACRA statutory auditor change between Nov 2026 and Dec 2026?",
+    "ground_truth": {
+      "prev_auditor": "SINBON ELECTRONICS SINGAPORE",
+      "curr_auditor": "(NONE / REMOVED)",
+      "change_type": "AUDITOR_REMOVED"
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_ENTITY_CHANGES"
+  },
+  {
+    "id": "Q095",
+    "category": "fresh_30d_auditor_change",
+    "temporal_post_cutoff": true,
+    "uen": "T13LL0036E",
+    "question": "Did P G WEE PARTNERSHIP LLP (UEN T13LL0036E) record an ACRA statutory auditor change between Nov 2026 and Dec 2026?",
+    "ground_truth": {
+      "prev_auditor": "SMILING GECKO SINGAPORE",
+      "curr_auditor": "(NONE / REMOVED)",
+      "change_type": "AUDITOR_REMOVED"
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_ENTITY_CHANGES"
+  },
+  {
+    "id": "Q096",
+    "category": "fresh_30d_auditor_change",
+    "temporal_post_cutoff": true,
+    "uen": "T14PF0014L",
+    "question": "Did BRIGHT ASSOCIATES (UEN T14PF0014L) record an ACRA statutory auditor change between Nov 2026 and Dec 2026?",
+    "ground_truth": {
+      "prev_auditor": "DQ INSTITUTE",
+      "curr_auditor": "(NONE / REMOVED)",
+      "change_type": "AUDITOR_REMOVED"
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_ENTITY_CHANGES"
+  },
+  {
+    "id": "Q097",
+    "category": "fresh_30d_auditor_change",
+    "temporal_post_cutoff": true,
+    "uen": "T14LL1910L",
+    "question": "Did DE ARTA LLP (UEN T14LL1910L) record an ACRA statutory auditor change between Nov 2026 and Dec 2026?",
+    "ground_truth": {
+      "prev_auditor": "SUN POWER ELECTRICAL",
+      "curr_auditor": "(NONE / REMOVED)",
+      "change_type": "AUDITOR_REMOVED"
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_ENTITY_CHANGES"
+  },
+  {
+    "id": "Q098",
+    "category": "fresh_30d_auditor_change",
+    "temporal_post_cutoff": true,
+    "uen": "T15PF0016H",
+    "question": "Did CS ASSURANCE (UEN T15PF0016H) record an ACRA statutory auditor change between Nov 2026 and Dec 2026?",
+    "ground_truth": {
+      "prev_auditor": "SUPASPACE",
+      "curr_auditor": "(NONE / REMOVED)",
+      "change_type": "AUDITOR_REMOVED"
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_ENTITY_CHANGES"
+  },
+  {
+    "id": "Q099",
+    "category": "fresh_30d_auditor_change",
+    "temporal_post_cutoff": true,
+    "uen": "T16LL1527A",
+    "question": "Did KMC & PARTNERS LLP (UEN T16LL1527A) record an ACRA statutory auditor change between Nov 2026 and Dec 2026?",
+    "ground_truth": {
+      "prev_auditor": "HAYMAN CAPITAL GROUP",
+      "curr_auditor": "(NONE / REMOVED)",
+      "change_type": "AUDITOR_REMOVED"
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_ENTITY_CHANGES"
+  },
+  {
+    "id": "Q100",
+    "category": "fresh_30d_auditor_change",
+    "temporal_post_cutoff": true,
+    "uen": "201628199Z",
+    "question": "Did SINGAPORE CA PAC (UEN 201628199Z) record an ACRA statutory auditor change between Nov 2026 and Dec 2026?",
+    "ground_truth": {
+      "prev_auditor": "CG CAPITAL PARTNERS GLOBAL",
+      "curr_auditor": "(NONE / REMOVED)",
+      "change_type": "AUDITOR_REMOVED"
+    },
+    "verification_channel": "snowflake:OXAIDE_DATA.V_ENTITY_CHANGES"
+  }
+]

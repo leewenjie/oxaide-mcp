@@ -1,0 +1,48 @@
+{
+  "generated_utc": "2026-12-17T02:06:20.266195+00:00",
+  "as_of_date": "2026-12-17",
+  "sources": {
+    "acra_current": {
+      "dataset": "ACRA Registered Entities (data.gov.sg, ODL v1.0)",
+      "entities": 2138423
+    },
+    "acra_prev": {
+      "dataset": "ACRA Prior Monthly Snapshot (Nov 2026)",
+      "entities": 2131548
+    },
+    "egazette_insolvency": {
+      "dataset": "Singapore Government Gazette High Court Insolvency RSS"
+    },
+    "bca_contractors": {
+      "dataset": "BCA Registered Contractors Directory (24,014 registrations)"
+    },
+    "gebiz_awards": {
+      "dataset": "GeBIZ Government Procurement Awards (18,531 awards)"
+    }
+  },
+  "artifacts": {
+    "01_egazette_acra_lag_early_warnings.csv": {
+      "rows": 16,
+      "sha256": "b67a4aafdadcc7bd9f6549e36880a7131a18cab1ae5348bb0224e42304bbd24d"
+    },
+    "02_unexpired_bca_contractors_in_liquidation.csv": {
+      "rows": 30,
+      "sha256": "f4ccc3ea0a8df9ade959c2dd89ce6a20aa4b69a8a3d51a4a27e2b47b0ec53679"
+    },
+    "03_fresh_30d_acra_credit_cliffs.csv": {
+      "rows": 95,
+      "sha256": "18689aba2ad67f9c893b118368de1c7a305f6a886055e60608876e56998c787d"
+    },
+    "04_gebiz_suppliers_in_liquidation.csv": {
+      "rows": 29,
+      "sha256": "d956007b359478bf44cde427f634a29824e763e4af1a1c96a3e58457291ebfe0"
+    },
+    "05_fresh_30d_auditor_changes.csv": {
+      "rows": 21,
+      "sha256": "11ffa438d22a3d3bee8745df0a3b30ed3a2c548d375e9927a1c88c5a5f2f8145"
+    },
+    "EXECUTIVE-PROOF-BRIEF.md": {
+      "sha256": "b55f3da64c339c8204dc2e20be4fdc5ac72173130596dcd3ae609dc9119bb2e7"
+    }
+  }
+}

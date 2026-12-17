@@ -1,0 +1,29 @@
+{
+  "benchmark_id": "OXAIDE-SG-KYB-100",
+  "executed_utc": "2026-12-17T02:04:18.379665+00:00",
+  "total_questions": 100,
+  "temporal_post_cutoff_questions": 74,
+  "static_llm_ceiling_without_live_tools_pct": 26.0,
+  "oxaide_primary_source_coverage": {
+    "total_verifiable_of_100": 100,
+    "mcp_live_insolvency_recall": "15/16",
+    "mcp_live_pulse_http": 200,
+    "mcp_live_gebiz_http": 200,
+    "live_api_uen_lookup_probe": "25/25",
+    "live_lei_lookup_dbs_top1": "DBS"
+  },
+  "latency_ms": {
+    "mcp_median_ms": 377,
+    "api_uen_lookup_median_ms": 2349,
+    "api_uen_lookup_p95_ms": 3630
+  },
+  "category_breakdown": {
+    "bca_contractor_insolvency": 20,
+    "canonical_uen_verification": 6,
+    "egazette_insolvency_lag": 16,
+    "fresh_30d_auditor_change": 14,
+    "fresh_30d_credit_cliff": 20,
+    "gebiz_supplier_liquidation": 20,
+    "live_registry_pulse": 4
+  }
+}
