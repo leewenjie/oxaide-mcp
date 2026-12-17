@@ -1,5 +1,7 @@
 # Oxaide Singapore Registry & Insolvency MCP (`@leewenjie/oxaide-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-leewenjie-oxaide-mcp-79dcadcc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-leewenjie-oxaide-mcp-79dcadcc)
+
 9-source Singapore corporate registry MCP server covering **2,138,423 ACRA entities** (15 Dec 2026 snapshot), cached IRAS GST verdicts, MAS Financial Institutions Directory licences, GLEIF LEI/BIC crosswalks, BCA contractor grades, GeBIZ government tender awards (FY21-FY26 archive S$118B+ and daily 24-category RSS), corporate OFAC/UN/UK watchlist hits, 6-digit postal cluster density, and daily **Singapore Government Gazette (eGazette) High Court insolvency alerts**.
 
 Maintained by **Hillmere Private Limited** (Singapore, UEN `201806463W`, est. 2018).
