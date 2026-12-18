@@ -3,7 +3,7 @@
   "name": "io.github.leewenjie/oxaide",
   "title": "Oxaide | Singapore 9-Source Registry & Insolvency MCP",
   "description": "2.14M Singapore ACRA entities, 9-source KYB, live eGazette insolvency alerts & GeBIZ awards.",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "websiteUrl": "https://oxaide.com/developers",
   "repository": {
     "source": "github",
@@ -20,7 +20,7 @@
     {
       "registryType": "npm",
       "identifier": "@leewenjie/oxaide-mcp",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "transport": {
         "type": "stdio"
       },

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Oxaide MCP Server (v2.2.0)
+ * Oxaide MCP Server (v2.2.1)
  * Zero-dependency stdio Model Context Protocol (MCP) bridge to the
  * Oxaide 9-Source Singapore Corporate Registry API & Hosted MCP (https://oxaide.com/mcp).
  *
@@ -22,7 +22,7 @@ import readline from 'node:readline';
 
 const BASE_URL = (process.env.OXAIDE_API_BASE || 'https://oxaide.com').replace(/\/+$/, '');
 const API_KEY = (process.env.OXAIDE_API_KEY || '').trim();
-const SERVER_INFO = { name: '@leewenjie/oxaide-mcp', version: '2.2.0' };
+const SERVER_INFO = { name: '@leewenjie/oxaide-mcp', version: '2.2.1' };
 
 const TOOLS = [
   {

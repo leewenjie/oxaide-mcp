@@ -1,6 +1,6 @@
 {
   "name": "@leewenjie/oxaide-mcp",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "MCP server for Singapore's 2.14M ACRA registry, 9-source KYB (MAS, BCA, GLEIF, GeBIZ, IRAS GST), and zero-auth live eGazette High Court insolvency alerts.",
   "mcpName": "io.github.leewenjie/oxaide",
   "homepage": "https://oxaide.com/developers",
