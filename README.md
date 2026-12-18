@@ -48,15 +48,22 @@ curl -sS https://oxaide.com/mcp \
 }
 ```
 
-`OXAIDE_API_KEY` is optional for the 3 public zero-auth tools (`sg_live_insolvency_alerts`, `sg_live_gebiz_awards`, `sg_business_pulse`). Issue a free 50-call/month sandbox key (no card) at https://oxaide.com/developers for single-entity and batch lookups.
+`OXAIDE_API_KEY` is optional for the public zero-auth tools (`sg_live_insolvency_alerts`, `sg_live_gebiz_awards`, `sg_business_pulse` via this bridge; the hosted endpoint serves 8 zero-auth tools in total, including 5 US tools). Issue a free 50-call/month sandbox key (no card) at https://oxaide.com/developers for single-entity and batch lookups.
 
 ## Available MCP Tools
+
+The hosted server at `https://oxaide.com/mcp` (v2.4.0) serves 10 tools: 8 zero-auth public tools (3 Singapore, 5 United States) and 2 authenticated Singapore entity tools. The local `stdio` bridge additionally exposes `sg_batch_lookup`.
 
 | Tool | Auth | Description |
 |---|---|---|
 | `sg_live_insolvency_alerts` | **None (public)** | Daily eGazette High Court winding-up orders, applications, and provisional liquidators where ACRA still shows "Live Company", with source PDF URLs and SHA-256 hashes. |
 | `sg_live_gebiz_awards` | **None (public)** | Daily 24-category Singapore government GeBIZ tender awards joined to ACRA UENs and BCA grades. |
 | `sg_business_pulse` | **None (public)** | Macro Singapore corporate registry pulse across 2,138,423 ACRA entities. |
+| `us_sofr_covenants` | **None (public)** | US SEC Form 8-K corporate credit agreements with SOFR spread grids, max leverage maintenance covenants, lead agent banks, GLEIF LEIs, and verbatim SEC quotes. |
+| `us_datacenter_power` | **None (public)** | Canonical, deduplicated US SEC AI data-center power commitments, MW leases, and PPAs, split into binding operational/PPA MW vs announced non-binding pipeline and LOIs. |
+| `us_alpha_signals` | **None (public)** | Cross-dataset US institutional alpha brief: data-center binding vs pipeline MW, FDIC Q3 2026 dual-stress regional bank exposure, stressed 8-K credit plus 10-K tariff overlap, M&A antitrust break-fee risk, and >=50% single-customer revenue cliffs. |
+| `us_ma_break_fees` | **None (public)** | Canonical, deduplicated US SEC Form 8-K M&A merger agreements with company termination fees, parent reverse termination fees, drop-dead dates, regulatory risk tiers, and verbatim SEC quotes. |
+| `us_supply_chain_tariff` | **None (public)** | US SEC 10-K major-customer (>10%) supply-chain concentration graph with China/Taiwan tariff risk ratings, >=50% single-customer revenue cliff flags, and credit-facility overlap. |
 | `sg_entity_lookup` | OAuth 2.1 / API Key | Full 9-source KYB payload for any Singapore UEN (ACRA, cached IRAS GST, MAS FID, GLEIF LEI/BIC, BCA grades, GeBIZ awards, corporate watchlist hits, postal cluster, eGazette alerts). |
 | `sg_entity_search` | OAuth 2.1 / API Key | Ranked company name search across 2,138,423 ACRA entities (live entities ranked first). |
 | `sg_batch_lookup` | API Key (Paid) | Verify up to 50 Singapore UENs per request via `POST /api/v1/sg/batch`. |
@@ -78,9 +85,9 @@ This repository includes the `OXAIDE-SG-KYB-100` ground-truth benchmark (`benchm
 - 74 of 100 benchmark questions depend on post-November 2026 live Gazette, ACRA, BCA, or auditor transitions (capping ungrounded static LLMs at 26.0% max accuracy without live tools).
 - Live Oxaide MCP verification achieved 377 ms median latency (`HTTP 200`) and 25/25 live UEN probe resolution. Full summary: https://hillmerehouse.com/data/oxaide-sg-kyb-benchmark/
 
-## Snowflake Marketplace (6 Live Zero-ETL Data Shares)
+## Snowflake Marketplace (14 Published Listings)
 
-All six shares include native Snowflake Semantic Views for Cortex Analyst and a 14-day free sample trial:
+All 14 published listings include native Snowflake Semantic Views for Cortex Analyst:
 
 - Free Singapore Business Pulse (`GZSWZ1NDJKK2F`): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKK2F
 - Singapore GeBIZ & BCA Procurement (`GZSWZ1NDJKK2N`, US$249/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKK2N
@@ -88,6 +95,14 @@ All six shares include native Snowflake Semantic Views for Cortex Analyst and a 
 - Global LEI & Sanctions Graph, 3.39M LEIs (`GZSWZ1NDJKKIV`, US$299/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKKIV
 - APAC Corporate Register, 11.22M entities (`GZSWZ1NDJKKJ0`, US$599/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKKJ0
 - 10-View Institutional SG KYB Graph (`GZSWZ1NDJKK2J`, US$799/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKK2J
+- Oxaide Screen: Zero-Egress Global Sanctions & KYB Screening (`GZSWZ1NDJKKIR`, US$399/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKKIR
+- US SEC Form D Private Capital Offerings, 2021-2026 (`GZSWZ1NDJKLO8`, US$499/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLO8
+- US FDIC Bank Risk: Uninsured Deposits & CRE (`GZSWZ1NDJKLOC`, US$499/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOC
+- US Federal Corporate Exclusions: BIS, OFAC & HHS OIG (`GZSWZ1NDJKLOG`, US$399/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOG
+- US Credit Covenants: SEC 8-K SOFR Grids & Leverage (`GZSWZ1NDJKLOK`, US$999/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOK
+- US 10-K Supply Chain & Tariff Risk (`GZSWZ1NDJKLOO`, US$899/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOO
+- US M&A Merger Terms & Break Fees (`GZSWZ1NDJKLOS`, US$799/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOS
+- US AI Data-Center Power Commitments & MW Leases (`GZSWZ1NDJKLOW`, US$1,199/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOW
 
 ## License & Provenance
 
