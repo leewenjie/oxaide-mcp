@@ -4,10 +4,12 @@
 
 Maintained by **Hillmere Private Limited** (Singapore, UEN `201806463W`, est. 2018).
 
-- **Remote Hosted MCP (Zero-Auth Public Tools + OAuth 2.1):** `https://oxaide.com/mcp`
+- **Remote Hosted MCP (Zero-Auth Public Tools + OAuth 2.1):** https://oxaide.com/mcp
 - **MCP Server Card:** https://oxaide.com/mcp/server-card
 - **OpenAPI 3.1 & Free Sandbox Key (50 calls/mo, no card):** https://oxaide.com/developers
 - **Live Credit Risk & Insolvency Desk:** https://oxaide.com/for/credit-risk
+- **Live Q4 2026 ACRA vs eGazette Lag Audit:** https://oxaide.com/reports/sg-register-lag-2026
+- **Free CSP Reg 22 & GLEIF LEI Checkers:** https://oxaide.com/tools/csp-risk-check | https://oxaide.com/tools/lei-check
 
 ## Option 1: Remote Streamable HTTP (Recommended, Zero Install)
 
@@ -52,13 +54,14 @@ curl -sS https://oxaide.com/mcp \
 
 ## Available MCP Tools
 
-The hosted server at `https://oxaide.com/mcp` (v2.4.0) serves 10 tools: 8 zero-auth public tools (3 Singapore, 5 United States) and 2 authenticated Singapore entity tools. The local `stdio` bridge additionally exposes `sg_batch_lookup`.
+The hosted server at https://oxaide.com/mcp (v2.4.0) serves 11 tools: 9 zero-auth public tools (4 Singapore, 5 United States) and 2 authenticated Singapore entity tools. The local `stdio` bridge additionally exposes `sg_batch_lookup`.
 
 | Tool | Auth | Description |
 |---|---|---|
 | `sg_live_insolvency_alerts` | **None (public)** | Daily eGazette High Court winding-up orders, applications, and provisional liquidators where ACRA still shows "Live Company", with source PDF URLs and SHA-256 hashes. |
 | `sg_live_gebiz_awards` | **None (public)** | Daily 24-category Singapore government GeBIZ tender awards joined to ACRA UENs and BCA grades. |
 | `sg_business_pulse` | **None (public)** | Macro Singapore corporate registry pulse across 2,138,423 ACRA entities. |
+| `sg_company_register_changes` | **None (public)** | Longitudinal monthly ACRA company register diffs (new incorporations, status deteriorations, struck-off entities, postal/SSIC shifts). |
 | `us_sofr_covenants` | **None (public)** | US SEC Form 8-K corporate credit agreements with SOFR spread grids, max leverage maintenance covenants, lead agent banks, GLEIF LEIs, and verbatim SEC quotes. |
 | `us_datacenter_power` | **None (public)** | Canonical, deduplicated US SEC AI data-center power commitments, MW leases, and PPAs, split into binding operational/PPA MW vs announced non-binding pipeline and LOIs. |
 | `us_alpha_signals` | **None (public)** | Cross-dataset US institutional alpha brief: data-center binding vs pipeline MW, FDIC Q3 2026 dual-stress regional bank exposure, stressed 8-K credit plus 10-K tariff overlap, M&A antitrust break-fee risk, and >=50% single-customer revenue cliffs. |
@@ -85,24 +88,26 @@ This repository includes the `OXAIDE-SG-KYB-100` ground-truth benchmark (`benchm
 - 74 of 100 benchmark questions depend on post-November 2026 live Gazette, ACRA, BCA, or auditor transitions (capping ungrounded static LLMs at 26.0% max accuracy without live tools).
 - Live Oxaide MCP verification achieved 377 ms median latency (`HTTP 200`) and 25/25 live UEN probe resolution. Full summary: https://hillmerehouse.com/data/oxaide-sg-kyb-benchmark/
 
-## Snowflake Marketplace (14 Published Listings)
+## Snowflake Marketplace (15 Published Listings) & Live Screeners
 
-All 14 published listings include native Snowflake Semantic Views for Cortex Analyst:
+All 15 published listings include native Snowflake Semantic Views for Cortex Analyst (catalogue: https://hillmerehouse.com/products/):
 
 - Free Singapore Business Pulse (`GZSWZ1NDJKK2F`): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKK2F
+- Free US Banking & Private Capital Macro Pulse (`GZSWZ1NDJKLO4`): https://hillmerehouse.com/data/oxaide-us-pulse/
 - Singapore GeBIZ & BCA Procurement (`GZSWZ1NDJKK2N`, US$249/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKK2N
-- Core Singapore ACRA Register (`GZSWZ7YDQC0`, US$299/mo): https://app.snowflake.com/marketplace/listing/GZSWZ7YDQC0
-- Global LEI & Sanctions Graph, 3.39M LEIs (`GZSWZ1NDJKKIV`, US$299/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKKIV
-- APAC Corporate Register, 11.22M entities (`GZSWZ1NDJKKJ0`, US$599/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKKJ0
-- 10-View Institutional SG KYB Graph (`GZSWZ1NDJKK2J`, US$799/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKK2J
-- Oxaide Screen: Zero-Egress Global Sanctions & KYB Screening (`GZSWZ1NDJKKIR`, US$399/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKKIR
-- US SEC Form D Private Capital Offerings, 2021-2026 (`GZSWZ1NDJKLO8`, US$499/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLO8
-- US FDIC Bank Risk: Uninsured Deposits & CRE (`GZSWZ1NDJKLOC`, US$499/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOC
-- US Federal Corporate Exclusions: BIS, OFAC & HHS OIG (`GZSWZ1NDJKLOG`, US$399/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOG
-- US Credit Covenants: SEC 8-K SOFR Grids & Leverage (`GZSWZ1NDJKLOK`, US$999/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOK
-- US 10-K Supply Chain & Tariff Risk (`GZSWZ1NDJKLOO`, US$899/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOO
-- US M&A Merger Terms & Break Fees (`GZSWZ1NDJKLOS`, US$799/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOS
-- US AI Data-Center Power Commitments & MW Leases (`GZSWZ1NDJKLOW`, US$1,199/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOW
+- Core Singapore ACRA Register (`GZSWZ7YDQC0`, US$299/mo): https://app.snowflake.com/marketplace/listing/GZSWZ7YDQC0 (sample: https://oxaide.com/data/singapore-company-register-changes)
+- Global LEI & Sanctions Graph, 3.39M LEIs (`GZSWZ1NDJKKIV`, US$299/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKKIV (docs: https://hillmerehouse.com/data/oxaide-global-lei/)
+- APAC Corporate Register, 11.22M entities (`GZSWZ1NDJKKJ0`, US$599/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKKJ0 (sample: https://oxaide.com/data/apac-corporate-register)
+- 10-View Institutional SG KYB Graph (`GZSWZ1NDJKK2J`, US$799/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKK2J (sample: https://oxaide.com/data/sg-institutional-kyb-graph)
+- Oxaide Screen: Zero-Egress Global Sanctions & KYB Screening (`GZSWZ1NDJKKIR`, US$399/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKKIR (docs: https://hillmerehouse.com/data/oxaide-screen/)
+- US SEC Form D Private Capital Offerings, 2021-2026 (`GZSWZ1NDJKLO8`, US$499/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLO8 (docs: https://hillmerehouse.com/data/oxaide-us-form-d/)
+- US FDIC Bank Risk: Uninsured Deposits & CRE (`GZSWZ1NDJKLOC`, US$499/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOC (screener: https://hillmerehouse.com/data/us-bank-risk/)
+- US Federal Corporate Exclusions: BIS, OFAC & HHS OIG (`GZSWZ1NDJKLOG`, US$399/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOG (sample: https://oxaide.com/data/us-federal-exclusions/private-offer)
+- US Credit Covenants: SEC 8-K SOFR Grids & Leverage (`GZSWZ1NDJKLOK`, US$999/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOK (screener: https://hillmerehouse.com/data/us-credit-covenants/)
+- US 10-K Supply Chain & Tariff Risk (`GZSWZ1NDJKLOO`, US$899/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOO (screener: https://hillmerehouse.com/data/us-supply-chain-tariff/)
+- US M&A Merger Terms & Break Fees (`GZSWZ1NDJKLOS`, US$799/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOS (screener: https://hillmerehouse.com/data/us-ma-break-fees/ | sample: https://oxaide.com/data/us-ma-merger-terms/private-offer)
+- US AI Data-Center Power Commitments & MW Leases (`GZSWZ1NDJKLOW`, US$1,199/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKLOW (screener: https://hillmerehouse.com/data/us-datacenter-power/ | sample: https://oxaide.com/data/us-ai-datacenter-power/private-offer)
+- APAC Public-Company Institutional Alpha Suite (JPX, HK SFC 14Y, India NSE 4Y, APAC Gov Orderbook, Taiwan Revenue): https://hillmerehouse.com/data/apac-alpha-signals/ | https://hillmerehouse.com/data/hk-short-alpha/
 
 ## License & Provenance
 
