@@ -54,10 +54,13 @@ curl -sS https://oxaide.com/mcp \
 
 ## Available MCP Tools
 
-The hosted server at https://oxaide.com/mcp (v2.4.0) serves 11 tools: 9 zero-auth public tools (4 Singapore, 5 United States) and 2 authenticated Singapore entity tools. The local `stdio` bridge additionally exposes `sg_batch_lookup`.
+The hosted server at https://oxaide.com/mcp (v2.7.0) serves 14 tools: 12 zero-auth public tools (4 Singapore, 3 Pan-APAC / Australia, 5 United States) and 2 authenticated Singapore entity tools. The local `stdio` bridge additionally exposes `sg_batch_lookup`.
 
 | Tool | Auth | Description |
 |---|---|---|
+| `apac_alpha_signals` | **None (public)** | 7-market APAC public-company institutional alpha feed (JP, KR, HK, IN, TW, AU, SG): Japan JPX short crowding, HK SFC short interest, India NSE Reg 30 order wins & risk alerts with official PDF URLs, Taiwan MOPS AI supply-chain monthly revenue, and Pan-APAC government contract orderbooks mapped to listed tickers (Snowflake Listing `GZSWZ1NDJKQQ1`). |
+| `apac_enforcement_screen` | **None (public)** | APAC & multilateral corporate enforcement screener (5,414 zero-PII records): World Bank/MDB Cross-Debarred Firms, SG MAS Investor Alert List, HK SFC Alert List, and AU ASIC Banned Organisations. |
+| `au_asic_licensee_check` | **None (public)** | Australia ASIC corporate Financial Services (AFS) & Credit licensee register check (10,418 zero-PII corporate licensees, CC BY 3.0 AU). |
 | `sg_live_insolvency_alerts` | **None (public)** | Daily eGazette High Court winding-up orders, applications, and provisional liquidators where ACRA still shows "Live Company", with source PDF URLs and SHA-256 hashes. |
 | `sg_live_gebiz_awards` | **None (public)** | Daily 24-category Singapore government GeBIZ tender awards joined to ACRA UENs and BCA grades. |
 | `sg_business_pulse` | **None (public)** | Macro Singapore corporate registry pulse across 2,138,423 ACRA entities. |
