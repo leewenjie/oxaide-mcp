@@ -1,8 +1,8 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "oxaide-apac-us-filings",
-  "version": "2.8.0",
-  "description": "Zero-PII institutional APAC and US regulatory filings, exchange disclosures, and 9-source Singapore KYB via Oxaide MCP.",
+  "version": "2.8.6",
+  "description": "Structured Asia-Pacific and US company filings, exchange disclosures, and Singapore corporate registry checks via Oxaide MCP.",
   "author": {
     "name": "Hillmere Private Limited",
     "email": "enquiries@hillmerehouse.com"

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "oxaide-apac-us-filings",
-  "version": "2.8.5",
-  "description": "Zero-PII institutional APAC and US regulatory filings, exchange disclosures, and Singapore 9-source KYB via Oxaide MCP.",
+  "version": "2.8.6",
+  "description": "Structured Asia-Pacific and US company filings, exchange disclosures, and Singapore corporate registry checks via Oxaide MCP.",
   "author": {
     "name": "Hillmere Private Limited",
     "url": "https://hillmerehouse.com"
@@ -16,7 +16,7 @@
       "interface": {
         "displayName": "Oxaide APAC & US Filings",
         "shortDescription": "APAC & US regulatory filings",
-        "longDescription": "Query primary-source APAC and US corporate filings directly inside ChatGPT: JPX short positions, HK SFC short interest, India NSE Reg 30 filings, Taiwan MOPS monthly revenue, pan-APAC government order books across JP/KR/HK/IN/TW/AU/SG, AU ASIC licences, SG ACRA/eGazette sources, APAC multilateral corporate enforcement screening, US SEC 8-K SOFR credit covenants, AI data-centre power commitments, M&A break fees, 10-K supply-chain concentration, and 9-source Singapore KYB. Zero personal PII; full historical tables (8 to 17 years depending on dataset) via Snowflake Marketplace or Direct USD Private Offer.",
+        "longDescription": "Search structured company filings and regulatory disclosures from Asia-Pacific and the United States, with links to official sources. Covers Japan JPX, Hong Kong SFC, India NSE Reg 30, Korea Open DART, Taiwan MOPS, Australia ASIC, APAC multilateral corporate enforcement, US SEC 8-K/10-K filings, and Singapore ACRA/eGazette corporate checks. Natural-person names are excluded from delivered tables.",
         "developerName": "Hillmere Private Limited",
         "category": "Finance",
         "capabilities": [
@@ -41,7 +41,7 @@
               "description": "India NSE largest order wins with official archive links",
               "prompt": "Use apac_alpha_signals with slice=in_nse_orders to list the largest disclosed India NSE Reg 30 corporate order wins with official NSE archive links.",
               "tools_triggered": "apac_alpha_signals",
-              "expected_behavior": "Returns India NSE Reg 30 order-win catalysts ranked by disclosed value, with company names, tickers, filing dates and official NSE archive links, capped to a public preview slice."
+              "expected_behavior": "Returns India NSE Reg 30 order-win catalysts ranked by disclosed value, with company names, tickers, filing dates and official NSE archive links, returned as a complete limited-row lookup slice."
             },
             {
               "description": "Taiwan MOPS AI supply-chain revenue leaders",
