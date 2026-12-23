@@ -7,7 +7,13 @@
       "extensions": {
         "com.openai": {
           "auth": {
-            "type": "mixed"
+            "type": "mixed",
+            "authorizationUrl": "https://oxaide.com/oauth/authorize",
+            "tokenUrl": "https://oxaide.com/api/oauth/token",
+            "client": {
+              "mode": "dcr"
+            },
+            "registrationUrl": "https://oxaide.com/api/oauth/register"
           }
         }
       }

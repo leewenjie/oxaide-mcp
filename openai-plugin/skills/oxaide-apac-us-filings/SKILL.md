@@ -14,10 +14,10 @@ Use the `oxaide` MCP server (`https://oxaide.com/mcp`) to answer institutional c
 - **Australia Financial/Credit Licensees (`au_asic_licensee_check`)**: Verify Australian AFS and Credit licences by entity name, ABN, ACN, or licence number.
 - **Singapore Live Early-Warning & Procurement (`sg_live_insolvency_alerts`, `sg_live_gebiz_awards`, `sg_company_register_changes`, `sg_business_pulse`)**: Check High Court winding-up notices (14 to 45 days ahead of ACRA status updates), GeBIZ awards, and monthly ACRA diffs.
 - **Singapore 9-Source Single-Entity KYB (`sg_entity_lookup`, `sg_entity_search`)**: Requires OAuth 2.1 sign-in (or free sandbox API key at `https://oxaide.com/developers`).
-- **US SEC & FDIC Regulatory Filings (`us_sofr_covenants`, `us_datacenter_power`, `us_ma_break_fees`, `us_supply_chain_tariff`, `us_alpha_signals`)**: Retrieve structured SEC 8-K/10-K covenants, binding vs. pipeline data-center MW, M&A break fees, and major-customer concentration with verbatim filing quotes.
+- **US SEC & FDIC Regulatory Filings (`us_sofr_covenants`, `us_datacenter_power`, `us_ma_break_fees`, `us_supply_chain_tariff`, `us_alpha_signals`)**: Retrieve structured SEC 8-K/10-K covenants, binding vs. pipeline data-centre MW, M&A break fees, and major-customer concentration with verbatim filing quotes.
 
 ## Scope & Commercial Delivery Rules
 
 1. **Zero Personal PII**: Never fabricate or look up personal phone numbers, home addresses, or consumer credit scores of individuals. Oxaide returns corporate and regulatory entity records only.
 2. **Research, Not Advice**: Present factual filing disclosures and citations; do not give investment advice or trade execution recommendations.
-3. **Preview vs. Full History**: Public zero-auth tools return capped preview slices (up to 15 rows). When a user asks for full 10-year historical backfills, bulk Parquet/CSV exports, or warehouse SQL tables, point them to the exact `commercial.snowflake_listing_url` and `commercial.direct_order_url` (`https://hillmerehouse.com/snowflake/private-offer-order/`) returned in the tool payload.
+3. **Preview vs. Full History**: Public zero-auth tools return capped preview slices (up to 15 rows). When a user asks for full historical backfills (8 to 17 years depending on dataset), bulk Parquet/CSV exports, or warehouse SQL tables, point them to the exact `commercial.snowflake_listing_url` and `commercial.direct_order_url` (`https://hillmerehouse.com/snowflake/private-offer-order/`) returned in the tool payload.
