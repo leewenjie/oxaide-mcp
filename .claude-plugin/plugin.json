@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "oxaide-apac-us-filings",
+  "version": "2.8.0",
+  "description": "Zero-PII institutional APAC and US regulatory filings, exchange disclosures, and 9-source Singapore KYB via Oxaide MCP.",
+  "author": {
+    "name": "Hillmere Private Limited",
+    "email": "enquiries@hillmerehouse.com"
+  },
+  "homepage": "https://oxaide.com/mcp",
+  "repository": "https://github.com/leewenjie/oxaide-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "finance",
+    "regulatory-filings",
+    "apac",
+    "sec-edgar",
+    "kyb",
+    "singapore",
+    "acra"
+  ],
+  "mcpServers": "./.mcp.json"
+}

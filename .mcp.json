@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "oxaide": {
+      "type": "http",
+      "url": "https://oxaide.com/mcp"
+    }
+  }
+}

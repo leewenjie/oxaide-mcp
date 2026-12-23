@@ -1,15 +1,15 @@
-# Oxaide Singapore Registry & Insolvency MCP (`@leewenjie/oxaide-mcp`)
+# Oxaide APAC & US Regulatory Filings + Singapore Registry MCP (`@leewenjie/oxaide-mcp`)
 
-9-source Singapore corporate registry MCP server covering **2,138,423 ACRA entities** (15 Dec 2026 snapshot), cached IRAS GST verdicts, MAS Financial Institutions Directory licences, GLEIF LEI/BIC crosswalks, BCA contractor grades, GeBIZ government tender awards (FY21-FY26 archive S$118B+ and daily 24-category RSS), corporate OFAC/UN/UK watchlist hits, 6-digit postal cluster density, and daily **Singapore Government Gazette (eGazette) High Court insolvency alerts**.
+Zero-PII institutional **APAC & US regulatory filings** and **9-source Singapore corporate registry** MCP server (`v2.8.0`, 14 live tools: 12 zero-auth public preview + 2 OAuth 2.1) covering 7-market APAC public-company filings (JPX, HK SFC, India NSE Reg 30 PDFs, Korea DART, Taiwan MOPS, AU ASIC/ASX, SG ACRA/eGazette), US SEC 8-K/10-K filings, APAC corporate enforcement screening, and **2,138,423 Singapore ACRA entities**.
 
 Maintained by **Hillmere Private Limited** (Singapore, UEN `201806463W`, est. 2018).
 
-- **Remote Hosted MCP (Zero-Auth Public Tools + OAuth 2.1):** https://oxaide.com/mcp
-- **MCP Server Card:** https://oxaide.com/mcp/server-card
+- **Remote Hosted MCP (12 Zero-Auth Preview Tools + OAuth 2.1):** https://oxaide.com/mcp
+- **MCP Server Card (`v2.8.0`):** https://oxaide.com/mcp/server-card
+- **OpenAI ChatGPT / Codex Plugin Bundle:** `openai-plugin/` (`plugin.json`, `mcp.json`, `skills/`)
+- **Claude Code / Claude Connectors Plugin Bundle:** `.claude-plugin/plugin.json` & `.mcp.json` (`/plugin marketplace add leewenjie/oxaide-mcp`)
+- **Direct USD Private Offer & 16 Snowflake Shares:** https://hillmerehouse.com/snowflake/private-offer-order/ | https://hillmerehouse.com/products/
 - **OpenAPI 3.1 & Free Sandbox Key (50 calls/mo, no card):** https://oxaide.com/developers
-- **Live Credit Risk & Insolvency Desk:** https://oxaide.com/for/credit-risk
-- **Live Q4 2026 ACRA vs eGazette Lag Audit:** https://oxaide.com/reports/sg-register-lag-2026
-- **Free CSP Reg 22 & GLEIF LEI Checkers:** https://oxaide.com/tools/csp-risk-check | https://oxaide.com/tools/lei-check
 
 ## Option 1: Remote Streamable HTTP (Recommended, Zero Install)
 
@@ -54,7 +54,7 @@ curl -sS https://oxaide.com/mcp \
 
 ## Available MCP Tools
 
-The hosted server at https://oxaide.com/mcp (v2.7.0) serves 14 tools: 12 zero-auth public tools (4 Singapore, 3 Pan-APAC / Australia, 5 United States) and 2 authenticated Singapore entity tools. The local `stdio` bridge additionally exposes `sg_batch_lookup`.
+The hosted server at https://oxaide.com/mcp (v2.8.0) serves 14 tools: 12 zero-auth public preview tools (capped up to 15 rows, covering 4 Singapore, 3 Pan-APAC / Australia, and 5 United States datasets) and 2 authenticated OAuth 2.1 Singapore entity tools. Full 10-year tables are delivered via Snowflake Marketplace or Direct USD Private Offer (`https://hillmerehouse.com/snowflake/private-offer-order/`). The local `stdio` bridge additionally exposes `sg_batch_lookup`.
 
 | Tool | Auth | Description |
 |---|---|---|
@@ -91,9 +91,11 @@ This repository includes the `OXAIDE-SG-KYB-100` ground-truth benchmark (`benchm
 - 74 of 100 benchmark questions depend on post-November 2026 live Gazette, ACRA, BCA, or auditor transitions (capping ungrounded static LLMs at 26.0% max accuracy without live tools).
 - Live Oxaide MCP verification achieved 377 ms median latency (`HTTP 200`) and 25/25 live UEN probe resolution. Full summary: https://hillmerehouse.com/data/oxaide-sg-kyb-benchmark/
 
-## Snowflake Marketplace (15 Published Listings) & Live Screeners
+## Snowflake Marketplace (16 Published Listings) & Direct USD Delivery
 
-All 15 published listings include native Snowflake Semantic Views for Cortex Analyst (catalogue: https://hillmerehouse.com/products/):
+All 16 published listings include native Snowflake Semantic Views for Cortex Analyst (catalogue: https://hillmerehouse.com/products/, Direct USD Private Offer: https://hillmerehouse.com/snowflake/private-offer-order/):
+
+- 7-Market APAC Public-Company Filings (`GZSWZ1NDJKQQ1`, US$1,499/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKQQ1
 
 - Free Singapore Business Pulse (`GZSWZ1NDJKK2F`): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKK2F
 - Free US Banking & Private Capital Macro Pulse (`GZSWZ1NDJKLO4`): https://hillmerehouse.com/data/oxaide-us-pulse/
