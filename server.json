@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.leewenjie/oxaide",
   "title": "Oxaide | APAC & US Regulatory Filings + Singapore 9-Source KYB MCP",
-  "description": "14 live tools (12 zero-auth + 2 OAuth 2.1): 7-market APAC exchange filings, APAC corporate enforcement, US SEC 8-K/10-K filings, and 2.14M Singapore ACRA entities.",
+  "description": "APAC & US filings and Singapore KYB: 14 MCP tools over 2.14M ACRA entities.",
   "version": "2.8.0",
   "websiteUrl": "https://oxaide.com/mcp",
   "repository": {
