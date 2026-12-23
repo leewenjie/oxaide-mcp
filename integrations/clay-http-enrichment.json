@@ -16,6 +16,6 @@
       "data.registration_date",
       "data.gst_registered"
     ],
-    "notes": "A null gst_registered value means unknown (not yet cached), never unregistered. Batch endpoint POST /api/v1/sg/batch accepts up to 50 UENs per call on Starter ($49/mo) and above."
+    "notes": "A null gst_registered value means unknown (not yet cached), never unregistered. Batch endpoint POST /api/v1/sg/batch accepts up to 50 UENs per call on Starter (S$69/mo) and above."
   }
 }

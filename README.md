@@ -1,6 +1,6 @@
 # Oxaide APAC & US Regulatory Filings + Singapore Registry MCP (`@leewenjie/oxaide-mcp`)
 
-Zero-PII institutional **APAC & US regulatory filings** and **9-source Singapore corporate registry** MCP server (`v2.8.0`, 14 live tools: 12 zero-auth public preview + 2 OAuth 2.1) covering 7-market APAC public-company filings (JPX, HK SFC, India NSE Reg 30 PDFs, Korea DART, Taiwan MOPS, AU ASIC/ASX, SG ACRA/eGazette), US SEC 8-K/10-K filings, APAC corporate enforcement screening, and **2,138,423 Singapore ACRA entities**.
+Zero-PII institutional **APAC & US regulatory filings** and **9-source Singapore corporate registry** MCP server (`v2.8.5`, 14 live tools: 12 zero-auth public lookup tools + 2 OAuth 2.1) covering 7-market APAC public-company filings (JPX, HK SFC, India NSE Reg 30 PDFs, Korea DART, Taiwan MOPS, AU ASIC/ASX, SG ACRA/eGazette), US SEC 8-K/10-K filings, APAC corporate enforcement screening, and **2,138,423 Singapore ACRA entities**.
 
 Maintained by **Hillmere Private Limited** (Singapore, UEN `201806463W`, est. 2018).
 
@@ -50,11 +50,11 @@ curl -sS https://oxaide.com/mcp \
 }
 ```
 
-`OXAIDE_API_KEY` is optional for the public zero-auth tools (`sg_live_insolvency_alerts`, `sg_live_gebiz_awards`, `sg_business_pulse` via this bridge; the hosted endpoint serves 8 zero-auth tools in total, including 5 US tools). Issue a free 50-call/month sandbox key (no card) at https://oxaide.com/developers for single-entity and batch lookups.
+`OXAIDE_API_KEY` is optional for all 12 zero-auth public lookup tools (proxied transparently to `https://oxaide.com/mcp` by `v2.8.5`). Issue a free 50-call/month sandbox key (no card) at https://oxaide.com/developers for authenticated single-entity (`sg_entity_lookup`, `sg_entity_search`) lookups.
 
 ## Available MCP Tools
 
-The hosted server at https://oxaide.com/mcp (v2.8.0) serves 14 tools: 12 zero-auth public preview tools (capped up to 15 rows, covering 4 Singapore, 3 Pan-APAC / Australia, and 5 United States datasets) and 2 authenticated OAuth 2.1 Singapore entity tools. Full 10-year tables are delivered via Snowflake Marketplace or Direct USD Private Offer (`https://hillmerehouse.com/snowflake/private-offer-order/`). The local `stdio` bridge additionally exposes `sg_batch_lookup`.
+The hosted server at https://oxaide.com/mcp and the `v2.8.5` `stdio` bridge serve all 14 live read-only tools: 12 zero-auth public lookup tools (up to 15 rows per query, covering 4 Singapore, 3 Pan-APAC / Australia, and 5 United States datasets) and 2 authenticated OAuth 2.1 / API-key Singapore entity tools. Full multi-year archives (8 to 17 years depending on dataset) are documented at https://oxaide.com/developers and https://hillmerehouse.com/products/.
 
 | Tool | Auth | Description |
 |---|---|---|
@@ -95,7 +95,7 @@ This repository includes the `OXAIDE-SG-KYB-100` ground-truth benchmark (`benchm
 
 All 16 published listings include native Snowflake Semantic Views for Cortex Analyst (catalogue: https://hillmerehouse.com/products/, Direct USD Private Offer: https://hillmerehouse.com/snowflake/private-offer-order/):
 
-- 7-Market APAC Public-Company Filings (`GZSWZ1NDJKQQ1`, US$1,499/mo): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKQQ1
+- 7-Market APAC Public-Company Filings (`GZSWZ1NDJKQQ1`, institutional single-desk from US$36,000/yr): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKQQ1
 
 - Free Singapore Business Pulse (`GZSWZ1NDJKK2F`): https://app.snowflake.com/marketplace/listing/GZSWZ1NDJKK2F
 - Free US Banking & Private Capital Macro Pulse (`GZSWZ1NDJKLO4`): https://hillmerehouse.com/data/oxaide-us-pulse/
