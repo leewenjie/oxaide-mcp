@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "oxaide-apac-us-filings",
+  "version": "2.8.0",
+  "description": "Zero-PII institutional APAC and US regulatory filings, exchange disclosures, and Singapore 9-source KYB via Oxaide MCP.",
+  "author": {
+    "name": "Hillmere Private Limited",
+    "url": "https://hillmerehouse.com"
+  },
+  "homepage": "https://oxaide.com/mcp",
+  "repository": "https://github.com/leewenjie/oxaide-mcp",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Oxaide APAC & US Filings",
+        "shortDescription": "APAC & US regulatory filings",
+        "longDescription": "Query primary-source APAC and US corporate filings directly inside ChatGPT and Office: 7-market APAC exchange disclosures (JPX, HK SFC, India NSE Reg 30 PDFs, Korea DART, Taiwan MOPS, AU ASIC/ASX, SG ACRA/eGazette), APAC multilateral corporate enforcement screening, US SEC 8-K SOFR credit covenants, AI data-center power commitments, M&A break fees, 10-K supply-chain concentration, and 9-source Singapore KYB. Zero personal PII; full 10-year tables available via Snowflake Marketplace or Direct USD Private Offer.",
+        "developerName": "Hillmere Private Limited",
+        "category": "Finance",
+        "capabilities": ["Interactive"],
+        "privacyPolicyUrl": "https://hillmerehouse.com/privacy/",
+        "supportUrl": "https://oxaide.com/developers",
+        "defaultPrompt": [
+          "List recent India NSE Reg 30 corporate order wins with official PDF URLs using apac_alpha_signals.",
+          "Find US SEC 8-K corporate credit agreements with SOFR spreads >= 350 bps using us_sofr_covenants.",
+          "Show recent Singapore High Court winding-up alerts where ACRA still shows Live Company via sg_live_insolvency_alerts."
+        ]
+      }
+    }
+  }
+}

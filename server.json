@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.leewenjie/oxaide",
-  "title": "Oxaide | Singapore 9-Source Registry & Insolvency MCP",
-  "description": "2.14M Singapore ACRA entities, 9-source KYB, live eGazette insolvency alerts & GeBIZ awards.",
-  "version": "2.2.1",
-  "websiteUrl": "https://oxaide.com/developers",
+  "title": "Oxaide | APAC & US Regulatory Filings + Singapore 9-Source KYB MCP",
+  "description": "14 live tools (12 zero-auth + 2 OAuth 2.1): 7-market APAC exchange filings, APAC corporate enforcement, US SEC 8-K/10-K filings, and 2.14M Singapore ACRA entities.",
+  "version": "2.8.0",
+  "websiteUrl": "https://oxaide.com/mcp",
   "repository": {
     "source": "github",
     "url": "https://github.com/leewenjie/oxaide-mcp",
@@ -27,7 +27,7 @@
       "environmentVariables": [
         {
           "name": "OXAIDE_API_KEY",
-          "description": "Optional for zero-auth public feeds (eGazette insolvency, GeBIZ awards, pulse). Required for sg_entity_lookup / sg_company_search / sg_batch_lookup (free 50-call/mo sandbox at https://oxaide.com/developers).",
+          "description": "Optional for the 12 zero-auth public preview feeds. Required for sg_entity_lookup / sg_entity_search / sg_batch_lookup (free 50-call/mo sandbox at https://oxaide.com/developers).",
           "isRequired": false,
           "isSecret": true
         }
