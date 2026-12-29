@@ -1,13 +1,13 @@
 # Oxaide APAC & US Regulatory Filings + Singapore Registry MCP (`@leewenjie/oxaide-mcp`)
 
-Zero-PII institutional **APAC & US regulatory filings** and **9-source Singapore corporate registry** MCP server (`v2.8.5`, 14 live tools: 12 zero-auth public lookup tools + 2 OAuth 2.1) covering 7-market APAC public-company filings (JPX, HK SFC, India NSE Reg 30 PDFs, Korea DART, Taiwan MOPS, AU ASIC/ASX, SG ACRA/eGazette), US SEC 8-K/10-K filings, APAC corporate enforcement screening, and **2,138,423 Singapore ACRA entities**.
+Zero-PII institutional **APAC & US regulatory filings** and **9-source Singapore corporate registry** MCP server (`v2.8.6`, 16 live tools: 14 zero-auth public lookup tools + 2 OAuth 2.1) covering 7-market APAC public-company filings (JPX, HK SFC, India NSE Reg 30 PDFs, Korea DART, Taiwan MOPS, AU ASIC/ASX, SG ACRA/eGazette), US SEC 8-K/10-K filings (including 8-K corporate distress alerts), APAC corporate enforcement screening, and **2,138,423 Singapore ACRA entities**.
 
 Maintained by **Hillmere Private Limited** (Singapore, UEN `201806463W`, est. 2018).
 
-- **Remote Hosted MCP (12 Zero-Auth Preview Tools + OAuth 2.1):** https://oxaide.com/mcp
+- **Remote Hosted MCP (14 Zero-Auth Preview Tools + OAuth 2.1):** https://oxaide.com/mcp
 - **MCP Server Card (`v2.8.0`):** https://oxaide.com/mcp/server-card
+- **Claude Connectors & Claude Code Plugin:** Live in Claude Directory (`https://oxaide.com/mcp`) and installable via `.claude-plugin/plugin.json` (`/plugin marketplace add leewenjie/oxaide-mcp`)
 - **OpenAI ChatGPT / Codex Plugin Bundle:** `openai-plugin/` (`plugin.json`, `mcp.json`, `skills/`)
-- **Claude Code / Claude Connectors Plugin Bundle:** `.claude-plugin/plugin.json` & `.mcp.json` (`/plugin marketplace add leewenjie/oxaide-mcp`)
 - **Direct USD Private Offer & 16 Snowflake Shares:** https://hillmerehouse.com/snowflake/private-offer-order/ | https://hillmerehouse.com/products/
 - **OpenAPI 3.1 & Free Sandbox Key (50 calls/mo, no card):** https://oxaide.com/developers
 
@@ -50,11 +50,11 @@ curl -sS https://oxaide.com/mcp \
 }
 ```
 
-`OXAIDE_API_KEY` is optional for all 12 zero-auth public lookup tools (proxied transparently to `https://oxaide.com/mcp` by `v2.8.5`). Issue a free 50-call/month sandbox key (no card) at https://oxaide.com/developers for authenticated single-entity (`sg_entity_lookup`, `sg_entity_search`) lookups.
+`OXAIDE_API_KEY` is optional for all 14 zero-auth public lookup tools (proxied transparently to `https://oxaide.com/mcp` by `v2.8.6`). Issue a free 50-call/month sandbox key (no card) at https://oxaide.com/developers for authenticated single-entity (`sg_entity_lookup`, `sg_entity_search`) lookups.
 
 ## Available MCP Tools
 
-The hosted server at https://oxaide.com/mcp and the `v2.8.5` `stdio` bridge serve all 14 live read-only tools: 12 zero-auth public lookup tools (up to 15 rows per query, covering 4 Singapore, 3 Pan-APAC / Australia, and 5 United States datasets) and 2 authenticated OAuth 2.1 / API-key Singapore entity tools. Full multi-year archives (8 to 17 years depending on dataset) are documented at https://oxaide.com/developers and https://hillmerehouse.com/products/.
+The hosted server at https://oxaide.com/mcp and the `v2.8.6` `stdio` bridge serve all 16 live read-only tools: 14 zero-auth public lookup tools (up to 15 rows per query, covering 4 Singapore, 3 Pan-APAC / Australia, and 7 United States datasets) and 2 authenticated OAuth 2.1 / API-key Singapore entity tools. Full multi-year archives (8 to 17 years depending on dataset) are documented at https://oxaide.com/developers and https://hillmerehouse.com/products/.
 
 | Tool | Auth | Description |
 |---|---|---|
@@ -66,8 +66,10 @@ The hosted server at https://oxaide.com/mcp and the `v2.8.5` `stdio` bridge serv
 | `sg_business_pulse` | **None (public)** | Macro Singapore corporate registry pulse across 2,138,423 ACRA entities. |
 | `sg_company_register_changes` | **None (public)** | Longitudinal monthly ACRA company register diffs (new incorporations, status deteriorations, struck-off entities, postal/SSIC shifts). |
 | `us_sofr_covenants` | **None (public)** | US SEC Form 8-K corporate credit agreements with SOFR spread grids, max leverage maintenance covenants, lead agent banks, GLEIF LEIs, and verbatim SEC quotes. |
-| `us_datacenter_power` | **None (public)** | Canonical, deduplicated US SEC AI data-center power commitments, MW leases, and PPAs, split into binding operational/PPA MW vs announced non-binding pipeline and LOIs. |
-| `us_alpha_signals` | **None (public)** | Cross-dataset US institutional alpha brief: data-center binding vs pipeline MW, FDIC Q3 2026 dual-stress regional bank exposure, stressed 8-K credit plus 10-K tariff overlap, M&A antitrust break-fee risk, and >=50% single-customer revenue cliffs. |
+| `us_sec_8k_distress` | **None (public)** | Verified US SEC Form 8-K corporate distress disclosures across 14,667 events and 5,289 issuers (Items 1.03 Bankruptcy, 2.04 Debt Default, 3.01 Delisting Notice, 4.01 Auditor Change, 4.02 Restatement) with 180-day multi-distress chains. |
+| `us_datacenter_power` | **None (public)** | Canonical, deduplicated US SEC AI data-centre power commitments, MW leases, and PPAs (currently on source-audit hold pending fresh blind-holdout verification). |
+| `us_bdc_private_credit_marks` | **None (public)** | US SEC Inline XBRL BDC Schedule of Investments loan marks across 34 BDCs (currently on source-audit hold pending fresh blind-holdout verification). |
+| `us_alpha_signals` | **None (public)** | Cross-dataset US institutional alpha brief: FDIC Q3 2026 dual-stress regional bank exposure, stressed 8-K credit plus 10-K tariff overlap, M&A antitrust break-fee risk, and >=50% single-customer revenue cliffs. |
 | `us_ma_break_fees` | **None (public)** | Canonical, deduplicated US SEC Form 8-K M&A merger agreements with company termination fees, parent reverse termination fees, drop-dead dates, regulatory risk tiers, and verbatim SEC quotes. |
 | `us_supply_chain_tariff` | **None (public)** | US SEC 10-K major-customer (>10%) supply-chain concentration graph with China/Taiwan tariff risk ratings, >=50% single-customer revenue cliff flags, and credit-facility overlap. |
 | `sg_entity_lookup` | OAuth 2.1 / API Key | Full 9-source KYB payload for any Singapore UEN (ACRA, cached IRAS GST, MAS FID, GLEIF LEI/BIC, BCA grades, GeBIZ awards, corporate watchlist hits, postal cluster, eGazette alerts). |
@@ -81,7 +83,7 @@ The hosted server at https://oxaide.com/mcp and the `v2.8.5` `stdio` bridge serv
 | **Public MCP & Web Checkers** | Live eGazette insolvency feed, daily GeBIZ awards, macro pulse, single web lookups | Free |
 | **9-Source KYB Dossier** | Instant PDF + SHA-256 JSON counterparty report (`oxaide.com/tools/dossier`) | S$39 one-time |
 | **Batch CSV Screening** | Upload supplier/borrower UEN CSV (`oxaide.com/tools/batch-check`) | S$25 / S$65 / S$650 one-time |
-| **Developer REST API** | 50 calls/mo Sandbox free; Starter / Growth / Scale (`oxaide.com/developers`) | Free / S$69 / S$199 / S$399 per month |
+| **Developer REST API** | 50 calls/mo Sandbox free; Starter / Growth / Scale / Business (`oxaide.com/developers`) | Free / USD 49 (S$69) / USD 149 (S$199) / USD 299 (S$399) / USD 750 per month |
 | **Instant Monthly Desk CSV** | Full scored monthly Credit Risk (688 rows), CRE (464 rows), or Corporate Banking (622 rows) pack with instant post-checkout download | S$299 one-time or monthly seat |
 
 ## Benchmarks and Open Sample Data

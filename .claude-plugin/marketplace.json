@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "oxaide-mcp-marketplace",
-  "version": "2.8.0",
+  "version": "2.8.6",
   "description": "Official Hillmere / Oxaide zero-PII APAC & US regulatory filings and Singapore KYB plugins for Claude.",
   "owner": {
     "name": "Hillmere Private Limited",
@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "oxaide-apac-us-filings",
-      "description": "14 live MCP tools (12 zero-auth preview + 2 OAuth 2.1): 7-market APAC exchange filings, APAC enforcement screening, US SEC 8-K/10-K filings, and 2.14M Singapore ACRA entities.",
+      "description": "16 live MCP tools (14 zero-auth + 2 OAuth 2.1): 7-market APAC exchange filings, APAC enforcement screening, US SEC 8-K/10-K filings (credit covenants, M&A break fees, 8-K distress, supply-chain tariff), and 2.14M Singapore ACRA entities.",
       "author": {
         "name": "Hillmere Private Limited"
       },

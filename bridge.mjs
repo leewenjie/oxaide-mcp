@@ -1,21 +1,21 @@
 #!/usr/bin/env node
 /**
- * Oxaide MCP Server (v2.8.5)
+ * Oxaide MCP Server (v2.8.6)
  * Zero-dependency stdio Model Context Protocol (MCP) proxy to the live
  * Oxaide Hosted Streamable HTTP MCP endpoint (https://oxaide.com/mcp).
  *
- * Exposes all 14 live read-only tools automatically (12 zero-auth APAC + US
+ * Exposes all 16 live read-only tools automatically (14 zero-auth APAC + US
  * regulatory filing tools + 2 OAuth 2.1 / API-key 9-source Singapore KYB tools).
  *
  * Set OXAIDE_API_KEY (optional; free 50-call/mo sandbox at https://oxaide.com/developers)
- * to unlock authenticated sg_entity_lookup and sg_entity_search alongside the 12 zero-auth tools.
+ * to unlock authenticated sg_entity_lookup and sg_entity_search alongside the 14 zero-auth tools.
  */
 import readline from 'node:readline';
 
 const BASE_URL = (process.env.OXAIDE_API_BASE || 'https://oxaide.com').replace(/\/+$/, '');
 const MCP_URL = `${BASE_URL}/mcp`;
 const API_KEY = (process.env.OXAIDE_API_KEY || '').trim();
-const SERVER_INFO = { name: '@leewenjie/oxaide-mcp', version: '2.8.5' };
+const SERVER_INFO = { name: '@leewenjie/oxaide-mcp', version: '2.8.6' };
 
 process.stdout.on('error', (err) => {
   if (err && err.code === 'EPIPE') process.exit(0);
@@ -29,7 +29,7 @@ async function forwardMcp(method, params = {}) {
   const headers = {
     'Content-Type': 'application/json',
     Accept: 'application/json, text/event-stream',
-    'User-Agent': 'oxaide-mcp-stdio/2.8.5',
+    'User-Agent': 'oxaide-mcp-stdio/2.8.6',
   };
   if (API_KEY) {
     headers.Authorization = `Bearer ${API_KEY}`;
