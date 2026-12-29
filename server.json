@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.leewenjie/oxaide",
   "title": "Oxaide | APAC & US Regulatory Filings + Singapore 9-Source KYB MCP",
-  "description": "APAC & US filings and Singapore KYB: 14 MCP tools over 2.14M ACRA entities.",
-  "version": "2.8.5",
+  "description": "APAC & US filings and Singapore KYB: 16 MCP tools over 2.14M ACRA entities.",
+  "version": "2.8.6",
   "websiteUrl": "https://oxaide.com/mcp",
   "repository": {
     "source": "github",
@@ -20,14 +20,14 @@
     {
       "registryType": "npm",
       "identifier": "@leewenjie/oxaide-mcp",
-      "version": "2.8.5",
+      "version": "2.8.6",
       "transport": {
         "type": "stdio"
       },
       "environmentVariables": [
         {
           "name": "OXAIDE_API_KEY",
-          "description": "Optional for the 12 zero-auth APAC & US public tools. Required for sg_entity_lookup and sg_entity_search (free 50-call/mo sandbox at https://oxaide.com/developers).",
+          "description": "Optional for the 14 zero-auth APAC & US public tools. Required for sg_entity_lookup and sg_entity_search (free 50-call/mo sandbox at https://oxaide.com/developers).",
           "isRequired": false,
           "isSecret": true
         }
