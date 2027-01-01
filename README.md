@@ -119,3 +119,13 @@ All 16 published listings include native Snowflake Semantic Views for Cortex Ana
 ## License & Provenance
 
 MIT License. Public register provenance: ACRA & GeBIZ via data.gov.sg (Singapore Open Data Licence v1.0), Singapore Government Gazette (`egazette.gov.sg`), BCA Contractors Registration System, MAS Financial Institutions Directory, GLEIF, and IRAS GST Register. Research, not legal or financial advice; confirm statutory filings directly on BizFile/IRAS.
+
+## Hillmere Institutional Filings & Open Specimen Data
+
+Every MCP preview tool is backed by full institutional datasets from **Hillmere Private Limited** (Singapore, UEN `201806463W`):
+
+- **10 Verified 25-Row Sample CSVs & Snowflake SQL (GitHub):** https://github.com/leewenjie/hillmere-apac-us-filing-samples
+- **Korea Open DART Event Data (Supply Contracts, CB/BW Refixing, Value-Up, 5% Stakes):** https://hillmerehouse.com/data/korea-dart-event-data/ | https://hillmerehouse.com/data/kr-dart-5pct-insider-clusters/
+- **Japan FSA EDINET Buybacks & Cross-Shareholdings (PDL 1.0):** https://hillmerehouse.com/data/jp-edinet-buybacks/ | https://hillmerehouse.com/data/jp-cross-shareholdings/
+- **Singapore ACRA Back-Book UEN Scrub (2.14M entities, free 50-UEN test):** https://hillmerehouse.com/data/sg-acra-backbook-scrub/
+- **Snowflake Marketplace Hub (16 Live Shares, Provider `GZSWZ7YDQBJ`):** https://hillmerehouse.com/snowflake/
